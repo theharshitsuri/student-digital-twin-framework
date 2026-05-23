@@ -1,0 +1,26 @@
+{
+  "phase": "phase3",
+  "passed": true,
+  "results": [
+    {
+      "name": "preference_normalization",
+      "passed": true,
+      "details": "{'morning_aversion': 1.0, 'workload_preference': 0.0, 'peer_influence_susceptibility': 0.5, 'schedule_compactness_preference': 1.0, 'risk_tolerance': 0.0, 'bottleneck_avoidance': 1.0}"
+    },
+    {
+      "name": "section_utility_response",
+      "passed": true,
+      "details": "early=-0.2655, later_with_friend=0.36"
+    },
+    {
+      "name": "course_utility_bottleneck_tension",
+      "passed": true,
+      "details": "avoider=-0.053, risk_taker=0.152"
+    },
+    {
+      "name": "policy_behavioral_breakdown",
+      "passed": true,
+      "details": "{'section': {'morning_fit': 0.17, 'schedule_compactness': 0.064, 'peer_alignment': 0.126, 'pathway_signal': 0.0, 'administrative_friction': 0.0}, 'course': {'bottleneck_tension': -0.137, 'workload_fit': 0.084}}"
+    }
+  ]
+}

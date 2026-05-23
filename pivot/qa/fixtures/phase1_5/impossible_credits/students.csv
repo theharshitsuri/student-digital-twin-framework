@@ -1,0 +1,4 @@
+student_id,cohort_term,program_code,current_term,status,morning_aversion,workload_preference,peer_influence_susceptibility,schedule_compactness_preference,risk_tolerance,declared_friends,holds,admission_path,math_placement
+S1001,2024FA,BSCS,2025FA,active,0.85,0.60,0.70,0.40,0.35,S1002,,ftic,calc_ready
+S1002,2024FA,BSCS,2025FA,active,0.25,0.80,0.55,0.75,0.50,S1001|S1003,,ftic,precalc
+S1003,2025SP,BSCS,2025FA,active,0.65,0.45,0.20,0.50,0.30,,financial_hold,transfer,calc_ready

@@ -1,0 +1,26 @@
+{
+  "phase": "phase4",
+  "passed": true,
+  "results": [
+    {
+      "name": "relationship_weighting",
+      "passed": true,
+      "details": "{'source_student_id': 'S1001', 'target_student_id': 'S1002', 'declared_friend': True, 'shared_cohort': True, 'shared_course_count': 4, 'shared_section_count': 0, 'weight': 1.4, 'rationale': ['declared friend edge', 'shared cohort', 'shared completed coursework']}"
+    },
+    {
+      "name": "section_entity_membership",
+      "passed": true,
+      "details": "{'section_id': '2025FA-PHY2048-02', 'course_code': 'PHY 2048', 'term_code': '2025FA', 'meeting_pattern': '', 'start_time': '', 'credits': 3.0, 'instructor': None, 'capacity': None, 'enrolled_student_ids': ['S1002']}"
+    },
+    {
+      "name": "social_signal_enrichment",
+      "passed": true,
+      "details": "{'section_id': '2025FA-PHY2048-02', 'friend_ids': ['S1002'], 'inferred_peer_ids': ['S1002'], 'shared_pathway_score': 1.4, 'rationale': ['declared friends present in section', 'historical peer/pathway ties present in section']}"
+    },
+    {
+      "name": "section_context_enrichment",
+      "passed": true,
+      "details": "{'section_id': '2025FA-PHY2048-02', 'course_code': 'PHY 2048', 'term_code': '2025FA', 'meeting_pattern': 'TR', 'start_time': '11:00', 'credits': 3.0, 'instructor': None, 'capacity': None, 'enrolled_peer_ids': ['S1002'], 'inferred_peer_ids': ['S1002'], 'friend_count': 1, 'shared_pathway_score': 1.4}"
+    }
+  ]
+}

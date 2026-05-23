@@ -1,0 +1,9 @@
+student_id,term_code,status,credits_attempted,credits_earned
+S1001,2024FA,active,10,10
+S1001,2025SP,active,10,10
+S1001,2025FA,active,6,0
+S1002,2024FA,active,9,9
+S1002,2025SP,active,7,9
+S1002,2025FA,active,6,0
+S1003,2025SP,active,7,7
+S1003,2025FA,active,3,0

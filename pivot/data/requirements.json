@@ -1,0 +1,133 @@
+{
+  "degree": "Computer Science B.S.C.S.",
+  "total_credits_required": 120,
+  "blocks": {
+    "Math & Science": {
+      "required_courses": [
+        "MAC 2311",
+        "MAC 2312",
+        "PHY 2048",
+        "PHY 2048L",
+        "PHY 2049",
+        "PHY 2049L"
+      ],
+      "credits_required": 18,
+      "description": "Calculus and Physics foundation"
+    },
+    "CS Core": {
+      "required_courses": [
+        "CIS 1930",
+        "COP 2510",
+        "COP 3514",
+        "CDA 3103",
+        "COT 3100",
+        "CDA 3201",
+        "CDA 3201L",
+        "COP 4530",
+        "CDA 4205",
+        "CDA 4205L",
+        "COT 4400",
+        "CNT 4419",
+        "COP 4600",
+        "CEN 4020",
+        "CIS 4250"
+      ],
+      "credits_required": 44,
+      "description": "Core Computer Science courses"
+    },
+    "Gen Ed": {
+      "required_courses": [
+        "ENC 1101",
+        "ENC 1102"
+      ],
+      "credits_required": 6,
+      "description": "Composition requirements"
+    },
+    "Gen Ed Electives": {
+      "electives": {
+        "Humanities": {
+          "count": 2,
+          "category": "Gen Ed Humanities",
+          "credits_per_course": 3
+        },
+        "Social Sciences": {
+          "count": 2,
+          "category": "Gen Ed Social",
+          "credits_per_course": 3
+        },
+        "Natural Science": {
+          "count": 2,
+          "category": "Science Elective",
+          "credits_per_course": 3
+        }
+      },
+      "credits_required": 18,
+      "description": "General Education electives"
+    },
+    "Major Electives": {
+      "electives": {
+        "Software": {
+          "count": 3,
+          "category": "Software Elective",
+          "credits_per_course": 3
+        },
+        "Technical": {
+          "count": 3,
+          "category": "Technical Elective",
+          "credits_per_course": 3
+        },
+        "Theory": {
+          "count": 1,
+          "category": "Theory Elective",
+          "credits_per_course": 3
+        }
+      },
+      "credits_required": 21,
+      "description": "Major-specific electives"
+    }
+  },
+  "critical_path": {
+    "description": "Expected course completion by semester to stay on track",
+    "semester_2": [
+      "CIS 1930",
+      "COP 2510",
+      "ENC 1101",
+      "MAC 2311",
+      "COP 3514",
+      "ENC 1102",
+      "MAC 2312",
+      "PHY 2048",
+      "PHY 2048L"
+    ],
+    "semester_4": [
+      "CDA 3103",
+      "COT 3100",
+      "PHY 2049",
+      "PHY 2049L"
+    ],
+    "semester_5": [
+      "CDA 3201",
+      "CDA 3201L",
+      "COP 4530"
+    ],
+    "semester_6": [
+      "EGN 2440"
+    ],
+    "semester_7": [
+      "CDA 4205",
+      "CDA 4205L",
+      "EGN 4450"
+    ],
+    "semester_8": [
+      "COT 4400"
+    ],
+    "semester_10": [
+      "CNT 4419",
+      "COP 4600"
+    ],
+    "semester_11": [
+      "CEN 4020",
+      "CIS 4250"
+    ]
+  }
+}

@@ -1,0 +1,4930 @@
+{
+    "ACG 2021": [
+        "Summer"
+    ],
+    "ACG 2071": [
+        "Summer"
+    ],
+    "ACG 3074": [
+        "Summer"
+    ],
+    "ACG 3103": [
+        "Summer"
+    ],
+    "ACG 3113": [
+        "Summer"
+    ],
+    "ACG 3341": [
+        "Summer"
+    ],
+    "ACG 3401": [
+        "Summer"
+    ],
+    "ACG 4123": [
+        "Summer"
+    ],
+    "ACG 4351": [
+        "Summer"
+    ],
+    "ACG 4632": [
+        "Summer"
+    ],
+    "ACG 4684": [
+        "Summer"
+    ],
+    "ACG 4931": [
+        "Summer"
+    ],
+    "ACG 4940": [
+        "Summer"
+    ],
+    "ACG 5205": [
+        "Summer"
+    ],
+    "ACG 5841": [
+        "Summer"
+    ],
+    "ACG 6026": [
+        "Summer"
+    ],
+    "ACG 6915": [
+        "Summer"
+    ],
+    "ACG 6936": [
+        "Summer"
+    ],
+    "ACG 7980": [
+        "Summer"
+    ],
+    "ADE 6389": [
+        "Summer"
+    ],
+    "ADE 7980": [
+        "Summer"
+    ],
+    "ADV 2214": [
+        "Summer"
+    ],
+    "ADV 3008": [
+        "Summer"
+    ],
+    "ADV 4800": [
+        "Summer"
+    ],
+    "AFA 2000": [
+        "Summer"
+    ],
+    "AFA 6905": [
+        "Summer"
+    ],
+    "AMH 2020": [
+        "Summer"
+    ],
+    "AMS 3700": [
+        "Summer"
+    ],
+    "ANG 5901": [
+        "Summer"
+    ],
+    "ANG 5910": [
+        "Summer"
+    ],
+    "ANG 6525": [
+        "Summer"
+    ],
+    "ANG 6905": [
+        "Summer"
+    ],
+    "ANG 6915": [
+        "Summer"
+    ],
+    "ANG 6971": [
+        "Summer"
+    ],
+    "ANG 7905": [
+        "Summer"
+    ],
+    "ANG 7910": [
+        "Summer"
+    ],
+    "ANG 7940": [
+        "Summer"
+    ],
+    "ANG 7980": [
+        "Summer"
+    ],
+    "ANT 2000": [
+        "Summer"
+    ],
+    "ANT 2410": [
+        "Summer"
+    ],
+    "ANT 2511": [
+        "Summer"
+    ],
+    "ANT 2511L": [
+        "Summer"
+    ],
+    "ANT 3101": [
+        "Summer"
+    ],
+    "ANT 3610": [
+        "Summer"
+    ],
+    "ANT 4401": [
+        "Summer"
+    ],
+    "ANT 4403": [
+        "Summer"
+    ],
+    "ANT 4495": [
+        "Summer"
+    ],
+    "ANT 4525": [
+        "Summer"
+    ],
+    "ANT 4824": [
+        "Summer"
+    ],
+    "ANT 4905": [
+        "Summer"
+    ],
+    "ANT 4930": [
+        "Summer"
+    ],
+    "ANT 4940": [
+        "Summer"
+    ],
+    "APK 3120": [
+        "Summer"
+    ],
+    "APK 4138C": [
+        "Summer"
+    ],
+    "APK 6902": [
+        "Summer"
+    ],
+    "ARC 2131C": [
+        "Summer"
+    ],
+    "ARC 2211": [
+        "Summer"
+    ],
+    "ARC 4931": [
+        "Summer"
+    ],
+    "ARC 5363": [
+        "Summer"
+    ],
+    "ARC 5365": [
+        "Summer"
+    ],
+    "ARC 5366": [
+        "Summer"
+    ],
+    "ARC 5931": [
+        "Summer"
+    ],
+    "ARC 6481": [
+        "Summer"
+    ],
+    "ARC 6930": [
+        "Summer"
+    ],
+    "ARC 6974": [
+        "Summer"
+    ],
+    "ARH 2000": [
+        "Summer"
+    ],
+    "ARH 2050": [
+        "Summer"
+    ],
+    "ARH 2051": [
+        "Summer"
+    ],
+    "ARH 4724": [
+        "Summer"
+    ],
+    "ARH 4890": [
+        "Summer"
+    ],
+    "ARH 4930": [
+        "Summer"
+    ],
+    "ARH 6055": [
+        "Summer"
+    ],
+    "ART 2201C": [
+        "Summer"
+    ],
+    "ART 2203C": [
+        "Summer"
+    ],
+    "ART 2251": [
+        "Summer"
+    ],
+    "ART 2301C": [
+        "Summer"
+    ],
+    "ART 2344": [
+        "Summer"
+    ],
+    "ART 2400C": [
+        "Summer"
+    ],
+    "ART 2430": [
+        "Summer"
+    ],
+    "ART 2500C": [
+        "Summer"
+    ],
+    "ART 2750C": [
+        "Summer"
+    ],
+    "ART 2930": [
+        "Summer"
+    ],
+    "ART 3513C": [
+        "Summer"
+    ],
+    "ART 3530C": [
+        "Summer"
+    ],
+    "ART 3612C": [
+        "Summer"
+    ],
+    "ART 3635": [
+        "Summer"
+    ],
+    "ART 3761C": [
+        "Summer"
+    ],
+    "ART 4614C": [
+        "Summer"
+    ],
+    "ART 4782C": [
+        "Summer"
+    ],
+    "ART 4814": [
+        "Summer"
+    ],
+    "ART 4905": [
+        "Summer"
+    ],
+    "ART 4930": [
+        "Summer"
+    ],
+    "ART 4940": [
+        "Summer"
+    ],
+    "ART 6811": [
+        "Summer"
+    ],
+    "ASL 2140C": [
+        "Summer"
+    ],
+    "ASL 2150C": [
+        "Summer"
+    ],
+    "ASL 3514": [
+        "Summer"
+    ],
+    "AST 2002": [
+        "Summer"
+    ],
+    "ATR 5105C": [
+        "Summer"
+    ],
+    "ATR 5125": [
+        "Summer"
+    ],
+    "ATR 5435": [
+        "Summer"
+    ],
+    "ATR 5534": [
+        "Summer"
+    ],
+    "ATR 5612": [
+        "Summer"
+    ],
+    "ATR 5835C": [
+        "Summer"
+    ],
+    "BCH 3053": [
+        "Summer"
+    ],
+    "BCH 6942": [
+        "Summer"
+    ],
+    "BME 3053": [
+        "Summer"
+    ],
+    "BME 4914": [
+        "Summer"
+    ],
+    "BME 4931": [
+        "Summer"
+    ],
+    "BME 4943": [
+        "Summer"
+    ],
+    "BME 5910": [
+        "Summer"
+    ],
+    "BME 5937": [
+        "Summer"
+    ],
+    "BME 6931": [
+        "Summer"
+    ],
+    "BME 6944": [
+        "Summer"
+    ],
+    "BME 6971": [
+        "Summer"
+    ],
+    "BME 7915": [
+        "Summer"
+    ],
+    "BME 7980": [
+        "Summer"
+    ],
+    "BOT 4851": [
+        "Summer"
+    ],
+    "BSC 1005": [
+        "Summer"
+    ],
+    "BSC 2010": [
+        "Summer"
+    ],
+    "BSC 2010L": [
+        "Summer"
+    ],
+    "BSC 2011": [
+        "Summer"
+    ],
+    "BSC 2011L": [
+        "Summer"
+    ],
+    "BSC 2085": [
+        "Summer"
+    ],
+    "BSC 2085L": [
+        "Summer"
+    ],
+    "BSC 2086": [
+        "Summer"
+    ],
+    "BSC 2086L": [
+        "Summer"
+    ],
+    "BSC 2093C": [
+        "Summer"
+    ],
+    "BSC 3312": [
+        "Summer"
+    ],
+    "BSC 3368C": [
+        "Summer"
+    ],
+    "BSC 4511": [
+        "Summer"
+    ],
+    "BSC 4910": [
+        "Summer"
+    ],
+    "BSC 4933": [
+        "Summer"
+    ],
+    "BSC 4940": [
+        "Summer"
+    ],
+    "BSC 6393": [
+        "Summer"
+    ],
+    "BSC 6437": [
+        "Summer"
+    ],
+    "BSC 6905": [
+        "Summer"
+    ],
+    "BSC 6910": [
+        "Summer"
+    ],
+    "BSC 6930": [
+        "Summer"
+    ],
+    "BSC 6932": [
+        "Summer"
+    ],
+    "BSC 6935": [
+        "Summer"
+    ],
+    "BSC 6939": [
+        "Summer"
+    ],
+    "BSC 6971": [
+        "Summer"
+    ],
+    "BSC 7910": [
+        "Summer"
+    ],
+    "BSC 7911": [
+        "Summer"
+    ],
+    "BSC 7936": [
+        "Summer"
+    ],
+    "BSC 7980": [
+        "Summer"
+    ],
+    "BUL 3320": [
+        "Summer"
+    ],
+    "BUL 3321": [
+        "Summer"
+    ],
+    "BUL 5842": [
+        "Summer"
+    ],
+    "CAP 4160": [
+        "Fall"
+    ],
+    "CAP 4401": [
+        "Spring"
+    ],
+    "CAP 4621": [
+        "Spring",
+        "Fall"
+    ],
+    "CAP 4628": [
+        "Spring"
+    ],
+    "CAP 4641": [
+        "Spring",
+        "Fall"
+    ],
+    "CAP 4662": [
+        "Fall"
+    ],
+    "CAP 4773": [
+        "Spring"
+    ],
+    "CAP 5400": [
+        "Fall"
+    ],
+    "CAP 5610": [
+        "Spring"
+    ],
+    "CAP 5625": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CAP 5627": [
+        "Spring"
+    ],
+    "CAP 5771": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CAP 6109": [
+        "Fall"
+    ],
+    "CAP 6317": [
+        "Spring"
+    ],
+    "CAP 6415": [
+        "Summer",
+        "Spring"
+    ],
+    "CAP 6619": [
+        "Summer",
+        "Spring"
+    ],
+    "CAP 6640": [
+        "Spring",
+        "Fall"
+    ],
+    "CCE 4031": [
+        "Summer"
+    ],
+    "CCE 5035": [
+        "Summer"
+    ],
+    "CCJ 3024": [
+        "Summer"
+    ],
+    "CCJ 3058": [
+        "Summer"
+    ],
+    "CCJ 3075": [
+        "Summer"
+    ],
+    "CCJ 3117": [
+        "Summer"
+    ],
+    "CCJ 3621": [
+        "Summer"
+    ],
+    "CCJ 3632": [
+        "Summer"
+    ],
+    "CCJ 3644": [
+        "Summer"
+    ],
+    "CCJ 3666": [
+        "Summer"
+    ],
+    "CCJ 3701": [
+        "Summer"
+    ],
+    "CCJ 4224": [
+        "Summer"
+    ],
+    "CCJ 4604": [
+        "Summer"
+    ],
+    "CCJ 4613": [
+        "Summer"
+    ],
+    "CCJ 4651": [
+        "Summer"
+    ],
+    "CCJ 4670": [
+        "Summer"
+    ],
+    "CCJ 4681": [
+        "Summer"
+    ],
+    "CCJ 4910": [
+        "Summer"
+    ],
+    "CCJ 4930": [
+        "Summer"
+    ],
+    "CCJ 4933": [
+        "Summer"
+    ],
+    "CCJ 4934": [
+        "Summer"
+    ],
+    "CCJ 4940": [
+        "Summer"
+    ],
+    "CCJ 6057": [
+        "Summer"
+    ],
+    "CCJ 6118": [
+        "Summer"
+    ],
+    "CCJ 6506": [
+        "Summer"
+    ],
+    "CCJ 6602": [
+        "Summer"
+    ],
+    "CCJ 6637": [
+        "Summer"
+    ],
+    "CCJ 6905": [
+        "Summer"
+    ],
+    "CCJ 6910": [
+        "Summer"
+    ],
+    "CCJ 6935": [
+        "Summer"
+    ],
+    "CCJ 6971": [
+        "Summer"
+    ],
+    "CCJ 7910": [
+        "Summer"
+    ],
+    "CCJ 7980": [
+        "Summer"
+    ],
+    "CDA 3103": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CDA 3201": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CDA 3201L": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CDA 4203": [
+        "Spring"
+    ],
+    "CDA 4203L": [
+        "Spring"
+    ],
+    "CDA 4205": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CDA 4205L": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CDA 4213": [
+        "Fall"
+    ],
+    "CDA 4213L": [
+        "Fall"
+    ],
+    "CDA 4253": [
+        "Spring"
+    ],
+    "CDA 4321": [
+        "Fall"
+    ],
+    "CDA 4323": [
+        "Fall"
+    ],
+    "CDA 4621": [
+        "Spring",
+        "Fall"
+    ],
+    "CDA 6328": [
+        "Fall"
+    ],
+    "CDA 6626": [
+        "Spring"
+    ],
+    "CEG 4011": [
+        "Summer"
+    ],
+    "CEG 4011L": [
+        "Summer"
+    ],
+    "CEN 3722": [
+        "Spring",
+        "Fall"
+    ],
+    "CEN 4020": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CEN 4072": [
+        "Fall"
+    ],
+    "CES 3102": [
+        "Summer"
+    ],
+    "CGN 3021L": [
+        "Summer"
+    ],
+    "CGN 4905": [
+        "Summer"
+    ],
+    "CGN 4933": [
+        "Summer"
+    ],
+    "CGN 6906": [
+        "Summer"
+    ],
+    "CGN 6933": [
+        "Summer"
+    ],
+    "CGN 6971": [
+        "Summer"
+    ],
+    "CGN 7915": [
+        "Summer"
+    ],
+    "CGN 7980": [
+        "Summer"
+    ],
+    "CGS 1540": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CGS 2060": [
+        "Spring",
+        "Fall"
+    ],
+    "CGS 2100": [
+        "Summer"
+    ],
+    "CGS 3303": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CGS 3853": [
+        "Spring",
+        "Fall"
+    ],
+    "CHM 2023": [
+        "Summer"
+    ],
+    "CHM 2045": [
+        "Summer"
+    ],
+    "CHM 2045L": [
+        "Summer"
+    ],
+    "CHM 2046": [
+        "Summer"
+    ],
+    "CHM 2046L": [
+        "Summer"
+    ],
+    "CHM 2210": [
+        "Summer"
+    ],
+    "CHM 2210L": [
+        "Summer"
+    ],
+    "CHM 2211": [
+        "Summer"
+    ],
+    "CHM 2211L": [
+        "Summer"
+    ],
+    "CHM 3080": [
+        "Summer"
+    ],
+    "CHM 3120C": [
+        "Summer"
+    ],
+    "CHM 3610": [
+        "Summer"
+    ],
+    "CHM 4060": [
+        "Summer"
+    ],
+    "CHM 4292": [
+        "Summer"
+    ],
+    "CHM 4410": [
+        "Summer"
+    ],
+    "CHM 4970": [
+        "Summer"
+    ],
+    "CHM 6971": [
+        "Summer"
+    ],
+    "CHM 6973": [
+        "Summer"
+    ],
+    "CHM 7820": [
+        "Summer"
+    ],
+    "CHM 7980": [
+        "Summer"
+    ],
+    "CIS 3213": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 3360": [
+        "Summer"
+    ],
+    "CIS 3363": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 3433": [
+        "Spring"
+    ],
+    "CIS 4083": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4200": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4212": [
+        "Spring"
+    ],
+    "CIS 4219": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4250": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4345": [
+        "Fall"
+    ],
+    "CIS 4365": [
+        "Summer"
+    ],
+    "CIS 4622": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4900": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4910": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4915": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4930": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4935": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4940": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 4947": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 6082": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 6214": [
+        "Spring"
+    ],
+    "CIS 6218": [
+        "Fall"
+    ],
+    "CIS 6220": [
+        "Spring"
+    ],
+    "CIS 6348": [
+        "Fall"
+    ],
+    "CIS 6373": [
+        "Spring"
+    ],
+    "CIS 6900": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 6930": [
+        "Spring",
+        "Fall"
+    ],
+    "CIS 6946": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 6971": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 7910": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CIS 7980": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CJE 3213": [
+        "Summer"
+    ],
+    "CJE 3650": [
+        "Summer"
+    ],
+    "CJE 3689": [
+        "Summer"
+    ],
+    "CJE 3701": [
+        "Summer"
+    ],
+    "CJE 6626": [
+        "Summer"
+    ],
+    "CJE 6627": [
+        "Summer"
+    ],
+    "CJE 6698": [
+        "Summer"
+    ],
+    "CJL 3110": [
+        "Summer"
+    ],
+    "CJL 3502": [
+        "Summer"
+    ],
+    "CLA 3103": [
+        "Summer"
+    ],
+    "CLP 4143": [
+        "Summer"
+    ],
+    "CLP 4314": [
+        "Summer"
+    ],
+    "CLP 4433": [
+        "Summer"
+    ],
+    "CLP 4941": [
+        "Summer"
+    ],
+    "CLP 6443": [
+        "Summer"
+    ],
+    "CLP 6462": [
+        "Summer"
+    ],
+    "CLT 3040": [
+        "Summer"
+    ],
+    "CLT 3370": [
+        "Summer"
+    ],
+    "CNT 4104": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CNT 4104L": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CNT 4403": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "CNT 4419": [
+        "Spring",
+        "Fall"
+    ],
+    "CNT 4603": [
+        "Fall"
+    ],
+    "CNT 5008": [
+        "Summer",
+        "Spring"
+    ],
+    "CNT 6410": [
+        "Spring"
+    ],
+    "COM 2000": [
+        "Summer"
+    ],
+    "COM 3051": [
+        "Summer"
+    ],
+    "COM 3052": [
+        "Summer"
+    ],
+    "COM 3120": [
+        "Summer"
+    ],
+    "COM 4022": [
+        "Summer"
+    ],
+    "COM 4027": [
+        "Summer"
+    ],
+    "COM 4152": [
+        "Summer"
+    ],
+    "COM 4710": [
+        "Summer"
+    ],
+    "COM 4958": [
+        "Summer"
+    ],
+    "COP 2030": [
+        "Summer"
+    ],
+    "COP 2250": [
+        "Summer"
+    ],
+    "COP 2510": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COP 2512": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 2513": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 3514": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COP 3515": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 4365": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 4520": [
+        "Fall"
+    ],
+    "COP 4530": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COP 4538": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 4600": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COP 4620": [
+        "Spring"
+    ],
+    "COP 4703": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COP 4710": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COP 4900": [
+        "Summer"
+    ],
+    "COP 4931": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 5008": [
+        "Spring"
+    ],
+    "COP 5227": [
+        "Spring"
+    ],
+    "COP 5230": [
+        "Summer",
+        "Spring"
+    ],
+    "COP 5532": [
+        "Spring"
+    ],
+    "COP 5612": [
+        "Summer",
+        "Spring"
+    ],
+    "COP 6527": [
+        "Fall"
+    ],
+    "COP 6536": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 6611": [
+        "Spring",
+        "Fall"
+    ],
+    "COP 6625": [
+        "Spring"
+    ],
+    "COP 6712": [
+        "Fall"
+    ],
+    "COT 3100": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COT 4210": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COT 4400": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "COT 4601": [
+        "Spring"
+    ],
+    "COT 5105": [
+        "Spring"
+    ],
+    "COT 5407": [
+        "Summer",
+        "Spring"
+    ],
+    "COT 6405": [
+        "Spring",
+        "Fall"
+    ],
+    "CPO 4034": [
+        "Summer"
+    ],
+    "CPO 4930": [
+        "Summer"
+    ],
+    "CRW 3111": [
+        "Summer"
+    ],
+    "CRW 3211": [
+        "Summer"
+    ],
+    "CRW 3311": [
+        "Summer"
+    ],
+    "CST 6920": [
+        "Summer"
+    ],
+    "CWR 4202": [
+        "Summer"
+    ],
+    "CWR 4202L": [
+        "Summer"
+    ],
+    "DAA 3624": [
+        "Summer"
+    ],
+    "DAA 4687": [
+        "Summer"
+    ],
+    "DAN 2100": [
+        "Summer"
+    ],
+    "DAN 4930": [
+        "Summer"
+    ],
+    "DEP 2004": [
+        "Summer"
+    ],
+    "DEP 4053": [
+        "Summer"
+    ],
+    "DIE 6248": [
+        "Summer"
+    ],
+    "DPT 9995": [
+        "Summer"
+    ],
+    "DPT 9996": [
+        "Summer"
+    ],
+    "EAB 6790": [
+        "Summer"
+    ],
+    "EAP 1851": [
+        "Summer"
+    ],
+    "EBD 6246": [
+        "Summer"
+    ],
+    "ECH 4267": [
+        "Summer"
+    ],
+    "ECH 4418": [
+        "Summer"
+    ],
+    "ECH 4905": [
+        "Summer"
+    ],
+    "ECH 4931": [
+        "Summer"
+    ],
+    "ECH 4944": [
+        "Summer"
+    ],
+    "ECH 5945": [
+        "Summer"
+    ],
+    "ECH 6906": [
+        "Summer"
+    ],
+    "ECH 6907": [
+        "Summer"
+    ],
+    "ECH 6930": [
+        "Summer"
+    ],
+    "ECH 6971": [
+        "Summer"
+    ],
+    "ECH 7915": [
+        "Summer"
+    ],
+    "ECH 7980": [
+        "Summer"
+    ],
+    "ECO 2013": [
+        "Summer"
+    ],
+    "ECO 2023": [
+        "Summer"
+    ],
+    "ECO 2052": [
+        "Summer"
+    ],
+    "ECO 3101": [
+        "Summer"
+    ],
+    "ECO 3203": [
+        "Summer"
+    ],
+    "ECO 3703": [
+        "Summer"
+    ],
+    "ECO 4270": [
+        "Summer"
+    ],
+    "ECO 4400": [
+        "Summer"
+    ],
+    "ECO 4401": [
+        "Summer"
+    ],
+    "ECO 4421": [
+        "Summer"
+    ],
+    "ECO 4914": [
+        "Summer"
+    ],
+    "ECO 6005": [
+        "Summer"
+    ],
+    "ECO 6917": [
+        "Summer"
+    ],
+    "ECO 7980": [
+        "Summer"
+    ],
+    "ECP 3008": [
+        "Summer"
+    ],
+    "ECP 3302": [
+        "Summer"
+    ],
+    "ECP 3530": [
+        "Summer"
+    ],
+    "ECT 6948": [
+        "Summer"
+    ],
+    "ECT 7791": [
+        "Summer"
+    ],
+    "ECT 7910": [
+        "Summer"
+    ],
+    "ECT 7980": [
+        "Summer"
+    ],
+    "ECW 6695": [
+        "Summer"
+    ],
+    "ECW 6696": [
+        "Summer"
+    ],
+    "EDA 6061": [
+        "Summer"
+    ],
+    "EDA 6106": [
+        "Summer"
+    ],
+    "EDA 6192": [
+        "Summer"
+    ],
+    "EDA 6194": [
+        "Summer"
+    ],
+    "EDA 6232": [
+        "Summer"
+    ],
+    "EDA 6910": [
+        "Summer"
+    ],
+    "EDA 6945": [
+        "Summer"
+    ],
+    "EDA 7280": [
+        "Summer"
+    ],
+    "EDA 7980": [
+        "Summer"
+    ],
+    "EDE 6506": [
+        "Summer"
+    ],
+    "EDE 7910": [
+        "Summer"
+    ],
+    "EDE 7980": [
+        "Summer"
+    ],
+    "EDF 2005": [
+        "Summer"
+    ],
+    "EDF 2085": [
+        "Summer"
+    ],
+    "EDF 3132": [
+        "Summer"
+    ],
+    "EDF 3214": [
+        "Summer"
+    ],
+    "EDF 3514": [
+        "Summer"
+    ],
+    "EDF 3604": [
+        "Summer"
+    ],
+    "EDF 4430": [
+        "Summer"
+    ],
+    "EDF 4490": [
+        "Summer"
+    ],
+    "EDF 4909": [
+        "Summer"
+    ],
+    "EDF 6217": [
+        "Summer"
+    ],
+    "EDF 6284": [
+        "Summer"
+    ],
+    "EDF 6407": [
+        "Summer"
+    ],
+    "EDF 6432": [
+        "Summer"
+    ],
+    "EDF 6481": [
+        "Summer"
+    ],
+    "EDF 6552": [
+        "Summer"
+    ],
+    "EDF 6883": [
+        "Summer"
+    ],
+    "EDF 6938": [
+        "Summer"
+    ],
+    "EDF 6944": [
+        "Summer"
+    ],
+    "EDF 7408": [
+        "Summer"
+    ],
+    "EDF 7410": [
+        "Summer"
+    ],
+    "EDF 7458": [
+        "Summer"
+    ],
+    "EDF 7462": [
+        "Summer"
+    ],
+    "EDF 7475": [
+        "Summer"
+    ],
+    "EDF 7477": [
+        "Summer"
+    ],
+    "EDF 7478": [
+        "Summer"
+    ],
+    "EDF 7910": [
+        "Summer"
+    ],
+    "EDF 7947": [
+        "Summer"
+    ],
+    "EDF 7980": [
+        "Summer"
+    ],
+    "EDG 2930": [
+        "Summer"
+    ],
+    "EDG 3374": [
+        "Summer"
+    ],
+    "EDG 4012": [
+        "Summer"
+    ],
+    "EDG 4444": [
+        "Summer"
+    ],
+    "EDG 4909": [
+        "Summer"
+    ],
+    "EDG 4934": [
+        "Summer"
+    ],
+    "EDG 4944": [
+        "Summer"
+    ],
+    "EDG 6627": [
+        "Summer"
+    ],
+    "EDG 6906": [
+        "Summer"
+    ],
+    "EDG 6931": [
+        "Summer"
+    ],
+    "EDG 6971": [
+        "Summer"
+    ],
+    "EDG 6975": [
+        "Summer"
+    ],
+    "EDG 7067": [
+        "Summer"
+    ],
+    "EDG 7069": [
+        "Summer"
+    ],
+    "EDG 7910": [
+        "Summer"
+    ],
+    "EDG 7931": [
+        "Summer"
+    ],
+    "EDG 7936": [
+        "Summer"
+    ],
+    "EDG 7939": [
+        "Summer"
+    ],
+    "EDG 7980": [
+        "Summer"
+    ],
+    "EDH 7007": [
+        "Summer"
+    ],
+    "EDH 7910": [
+        "Summer"
+    ],
+    "EDH 7980": [
+        "Summer"
+    ],
+    "EDM 3620": [
+        "Summer"
+    ],
+    "EDP 3273": [
+        "Summer"
+    ],
+    "EEC 4203": [
+        "Summer"
+    ],
+    "EEC 4303": [
+        "Summer"
+    ],
+    "EEC 4408": [
+        "Summer"
+    ],
+    "EEC 4604": [
+        "Summer"
+    ],
+    "EEC 7910": [
+        "Summer"
+    ],
+    "EEC 7980": [
+        "Summer"
+    ],
+    "EEE 3302": [
+        "Summer"
+    ],
+    "EEE 3394": [
+        "Summer"
+    ],
+    "EEE 6276": [
+        "Summer"
+    ],
+    "EEE 6319": [
+        "Summer"
+    ],
+    "EEE 6365": [
+        "Summer"
+    ],
+    "EEL 2161": [
+        "Summer"
+    ],
+    "EEL 3163C": [
+        "Summer"
+    ],
+    "EEL 4102": [
+        "Summer"
+    ],
+    "EEL 4740": [
+        "Summer"
+    ],
+    "EEL 4782": [
+        "Summer"
+    ],
+    "EEL 4905": [
+        "Summer"
+    ],
+    "EEL 4935": [
+        "Summer"
+    ],
+    "EEL 4940": [
+        "Summer"
+    ],
+    "EEL 5771": [
+        "Fall"
+    ],
+    "EEL 6764": [
+        "Spring",
+        "Fall"
+    ],
+    "EEL 6787": [
+        "Summer"
+    ],
+    "EEL 6908": [
+        "Summer"
+    ],
+    "EEL 6935": [
+        "Summer"
+    ],
+    "EEL 6971": [
+        "Summer"
+    ],
+    "EEL 7910": [
+        "Summer"
+    ],
+    "EEL 7980": [
+        "Summer"
+    ],
+    "EEX 3751": [
+        "Summer"
+    ],
+    "EEX 4070": [
+        "Summer"
+    ],
+    "EEX 4241": [
+        "Summer"
+    ],
+    "EEX 4742": [
+        "Summer"
+    ],
+    "EEX 4764": [
+        "Summer"
+    ],
+    "EEX 6732": [
+        "Summer"
+    ],
+    "EEX 7910": [
+        "Summer"
+    ],
+    "EEX 7980": [
+        "Summer"
+    ],
+    "EGN 1113": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3000": [
+        "Spring",
+        "Fall"
+    ],
+    "EGN 3000L": [
+        "Spring",
+        "Fall"
+    ],
+    "EGN 3311": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3321": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3331": [
+        "Fall"
+    ],
+    "EGN 3331L": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3343": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3353": [
+        "Fall"
+    ],
+    "EGN 3365": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3373": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3374": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3375": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3420": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3433": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3443": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "EGN 3615": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 3940": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 4450": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "EGN 4453": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 4454": [
+        "Fall"
+    ],
+    "EGN 4905": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 4930": [
+        "Summer",
+        "Fall"
+    ],
+    "EGN 5940": [
+        "Summer",
+        "Fall"
+    ],
+    "EIN 4142": [
+        "Summer"
+    ],
+    "EIN 4172": [
+        "Summer"
+    ],
+    "EIN 4451": [
+        "Summer"
+    ],
+    "EIN 4933": [
+        "Summer"
+    ],
+    "EIN 4940": [
+        "Summer"
+    ],
+    "EIN 6145": [
+        "Summer"
+    ],
+    "EIN 6178": [
+        "Summer"
+    ],
+    "EIN 6458": [
+        "Summer"
+    ],
+    "EIN 6935": [
+        "Summer"
+    ],
+    "EIN 6936": [
+        "Summer"
+    ],
+    "EIN 6971": [
+        "Summer"
+    ],
+    "EME 2040": [
+        "Summer"
+    ],
+    "EME 4390": [
+        "Summer"
+    ],
+    "EME 6207": [
+        "Summer"
+    ],
+    "EME 6348": [
+        "Summer"
+    ],
+    "EME 6356": [
+        "Summer"
+    ],
+    "EME 6419": [
+        "Summer"
+    ],
+    "EME 6457": [
+        "Summer"
+    ],
+    "EME 6906": [
+        "Summer"
+    ],
+    "EME 6936": [
+        "Summer"
+    ],
+    "EME 7458": [
+        "Summer"
+    ],
+    "EME 7910": [
+        "Summer"
+    ],
+    "EME 7980": [
+        "Summer"
+    ],
+    "EML 3022": [
+        "Summer"
+    ],
+    "EML 3035": [
+        "Summer"
+    ],
+    "EML 3041": [
+        "Summer"
+    ],
+    "EML 4106C": [
+        "Summer"
+    ],
+    "EML 4123": [
+        "Summer"
+    ],
+    "EML 4220": [
+        "Summer"
+    ],
+    "EML 4302": [
+        "Summer"
+    ],
+    "EML 4325": [
+        "Summer"
+    ],
+    "EML 4501": [
+        "Summer"
+    ],
+    "EML 4552": [
+        "Summer"
+    ],
+    "EML 4905": [
+        "Summer"
+    ],
+    "EML 4930": [
+        "Summer"
+    ],
+    "EML 6907": [
+        "Summer"
+    ],
+    "EML 7915": [
+        "Summer"
+    ],
+    "EML 7980": [
+        "Summer"
+    ],
+    "ENC 1101": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "ENC 1102": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "ENC 2210": [
+        "Summer",
+        "Fall"
+    ],
+    "ENC 3242": [
+        "Fall"
+    ],
+    "ENC 3246": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "ENC 3250": [
+        "Summer",
+        "Fall"
+    ],
+    "ENC 3310": [
+        "Summer",
+        "Fall"
+    ],
+    "ENC 3331": [
+        "Fall"
+    ],
+    "ENC 3370": [
+        "Fall"
+    ],
+    "ENC 3416": [
+        "Fall"
+    ],
+    "ENC 4212": [
+        "Fall"
+    ],
+    "ENC 4906": [
+        "Summer"
+    ],
+    "ENC 4940": [
+        "Fall"
+    ],
+    "ENC 6336": [
+        "Fall"
+    ],
+    "ENC 6745": [
+        "Fall"
+    ],
+    "ENG 3674": [
+        "Summer"
+    ],
+    "ENG 4955": [
+        "Summer"
+    ],
+    "ENG 6837": [
+        "Summer"
+    ],
+    "ENG 6916": [
+        "Summer"
+    ],
+    "ENG 6946": [
+        "Summer"
+    ],
+    "ENG 6971": [
+        "Summer"
+    ],
+    "ENG 7916": [
+        "Summer"
+    ],
+    "ENG 7939": [
+        "Summer"
+    ],
+    "ENG 7980": [
+        "Summer"
+    ],
+    "ENL 3230": [
+        "Summer"
+    ],
+    "ENL 4501": [
+        "Summer"
+    ],
+    "ENT 3003": [
+        "Summer"
+    ],
+    "ENT 4024": [
+        "Summer"
+    ],
+    "ENT 4940": [
+        "Summer"
+    ],
+    "ENT 6207": [
+        "Summer"
+    ],
+    "ENT 6636": [
+        "Summer"
+    ],
+    "ENT 6930": [
+        "Summer"
+    ],
+    "ENV 4082": [
+        "Summer"
+    ],
+    "ENV 6518": [
+        "Summer"
+    ],
+    "ESC 2000": [
+        "Summer"
+    ],
+    "ESE 4322": [
+        "Summer"
+    ],
+    "ESE 5344": [
+        "Summer"
+    ],
+    "ESE 7910": [
+        "Summer"
+    ],
+    "ESI 7911": [
+        "Summer"
+    ],
+    "ESI 7980": [
+        "Summer"
+    ],
+    "EVR 2001": [
+        "Summer"
+    ],
+    "EVR 2001L": [
+        "Summer"
+    ],
+    "EVR 2861": [
+        "Summer"
+    ],
+    "EVR 3218": [
+        "Summer"
+    ],
+    "EVR 4027": [
+        "Summer"
+    ],
+    "EVR 4114": [
+        "Summer"
+    ],
+    "EVR 4163": [
+        "Summer"
+    ],
+    "EVR 4905": [
+        "Summer"
+    ],
+    "EVR 4921": [
+        "Summer"
+    ],
+    "EVR 4930": [
+        "Summer"
+    ],
+    "EVR 4940": [
+        "Summer"
+    ],
+    "EVR 6115": [
+        "Summer"
+    ],
+    "EVR 6908": [
+        "Summer"
+    ],
+    "EVR 6971": [
+        "Summer"
+    ],
+    "EVR 7980": [
+        "Summer"
+    ],
+    "EXP 4204C": [
+        "Summer"
+    ],
+    "EXP 4304": [
+        "Summer"
+    ],
+    "EXP 4404": [
+        "Summer"
+    ],
+    "EXP 4680C": [
+        "Summer"
+    ],
+    "FIL 1002": [
+        "Summer"
+    ],
+    "FIL 3720C": [
+        "Summer"
+    ],
+    "FIL 3854": [
+        "Summer"
+    ],
+    "FIL 4053": [
+        "Summer"
+    ],
+    "FIN 2100": [
+        "Summer"
+    ],
+    "FIN 3005": [
+        "Summer"
+    ],
+    "FIN 3144": [
+        "Summer"
+    ],
+    "FIN 3233": [
+        "Summer"
+    ],
+    "FIN 3403": [
+        "Summer"
+    ],
+    "FIN 3604": [
+        "Summer"
+    ],
+    "FIN 4128": [
+        "Summer"
+    ],
+    "FIN 4303": [
+        "Summer"
+    ],
+    "FIN 4414": [
+        "Summer"
+    ],
+    "FIN 4443": [
+        "Summer"
+    ],
+    "FIN 4453": [
+        "Summer"
+    ],
+    "FIN 4461": [
+        "Summer"
+    ],
+    "FIN 4504": [
+        "Summer"
+    ],
+    "FIN 4940": [
+        "Summer"
+    ],
+    "FIN 4970": [
+        "Summer"
+    ],
+    "FIN 6150": [
+        "Summer"
+    ],
+    "FIN 6406": [
+        "Summer"
+    ],
+    "FIN 6416": [
+        "Summer"
+    ],
+    "FIN 6465": [
+        "Summer"
+    ],
+    "FIN 6515": [
+        "Summer"
+    ],
+    "FIN 6605": [
+        "Summer"
+    ],
+    "FIN 6906": [
+        "Summer"
+    ],
+    "FIN 6915": [
+        "Summer"
+    ],
+    "FIN 7980": [
+        "Summer"
+    ],
+    "FLE 4290": [
+        "Summer"
+    ],
+    "FLE 5291": [
+        "Summer"
+    ],
+    "FLE 7700": [
+        "Summer"
+    ],
+    "FOL 2100": [
+        "Summer"
+    ],
+    "FRE 1120": [
+        "Summer"
+    ],
+    "FRE 1121": [
+        "Summer"
+    ],
+    "FRE 2200": [
+        "Summer"
+    ],
+    "FRE 2201": [
+        "Summer"
+    ],
+    "FRE 2240": [
+        "Summer"
+    ],
+    "FRE 2241": [
+        "Summer"
+    ],
+    "FRE 3470": [
+        "Summer"
+    ],
+    "FRE 6910": [
+        "Summer"
+    ],
+    "GEA 2000": [
+        "Summer"
+    ],
+    "GEB 2935": [
+        "Summer"
+    ],
+    "GEB 3033": [
+        "Summer"
+    ],
+    "GEB 3373": [
+        "Summer"
+    ],
+    "GEB 4890": [
+        "Summer"
+    ],
+    "GEB 6215": [
+        "Summer"
+    ],
+    "GEB 6255": [
+        "Summer"
+    ],
+    "GEB 6368": [
+        "Summer"
+    ],
+    "GEB 6445": [
+        "Summer"
+    ],
+    "GEB 6895": [
+        "Summer"
+    ],
+    "GEB 6898": [
+        "Summer"
+    ],
+    "GEB 6930": [
+        "Summer"
+    ],
+    "GEB 7939": [
+        "Summer"
+    ],
+    "GEO 2400": [
+        "Summer"
+    ],
+    "GEO 3164C": [
+        "Summer"
+    ],
+    "GEO 4340": [
+        "Summer"
+    ],
+    "GEO 4372": [
+        "Summer"
+    ],
+    "GEO 4930": [
+        "Summer"
+    ],
+    "GEO 4933": [
+        "Summer"
+    ],
+    "GEO 6347": [
+        "Summer"
+    ],
+    "GEO 6908": [
+        "Summer"
+    ],
+    "GEO 6918": [
+        "Summer"
+    ],
+    "GEO 6944": [
+        "Summer"
+    ],
+    "GEO 6971": [
+        "Summer"
+    ],
+    "GEO 7980": [
+        "Summer"
+    ],
+    "GER 1120": [
+        "Summer"
+    ],
+    "GER 1121": [
+        "Summer"
+    ],
+    "GER 6908": [
+        "Summer"
+    ],
+    "GEY 2000": [
+        "Summer"
+    ],
+    "GEY 3601": [
+        "Summer"
+    ],
+    "GEY 3625": [
+        "Summer"
+    ],
+    "GEY 4102": [
+        "Summer"
+    ],
+    "GEY 4608": [
+        "Summer"
+    ],
+    "GEY 4612": [
+        "Summer"
+    ],
+    "GEY 4635": [
+        "Summer"
+    ],
+    "GEY 4641": [
+        "Summer"
+    ],
+    "GEY 4917": [
+        "Summer"
+    ],
+    "GEY 4945": [
+        "Summer"
+    ],
+    "GEY 5642": [
+        "Summer"
+    ],
+    "GEY 6607": [
+        "Summer"
+    ],
+    "GEY 6617": [
+        "Summer"
+    ],
+    "GEY 6910": [
+        "Summer"
+    ],
+    "GEY 6940": [
+        "Summer"
+    ],
+    "GEY 7911": [
+        "Summer"
+    ],
+    "GEY 7980": [
+        "Summer"
+    ],
+    "GIS 3006": [
+        "Summer"
+    ],
+    "GIS 6307": [
+        "Summer"
+    ],
+    "GLY 4905": [
+        "Summer"
+    ],
+    "GLY 4915": [
+        "Summer"
+    ],
+    "GLY 4947": [
+        "Summer"
+    ],
+    "GLY 6905": [
+        "Summer"
+    ],
+    "GLY 6971": [
+        "Summer"
+    ],
+    "GLY 7912": [
+        "Summer"
+    ],
+    "GLY 7980": [
+        "Summer"
+    ],
+    "GMS 6004": [
+        "Summer"
+    ],
+    "GMS 6094": [
+        "Summer"
+    ],
+    "GMS 6107": [
+        "Summer"
+    ],
+    "GMS 6111": [
+        "Summer"
+    ],
+    "GMS 6114": [
+        "Summer"
+    ],
+    "GMS 6201": [
+        "Summer"
+    ],
+    "GMS 6325": [
+        "Summer"
+    ],
+    "GMS 6604": [
+        "Summer"
+    ],
+    "GMS 6605": [
+        "Summer"
+    ],
+    "GMS 6609C": [
+        "Summer"
+    ],
+    "GMS 6671": [
+        "Summer"
+    ],
+    "GMS 6735": [
+        "Summer"
+    ],
+    "GMS 6871": [
+        "Summer"
+    ],
+    "GMS 6908": [
+        "Summer"
+    ],
+    "GMS 6942": [
+        "Summer"
+    ],
+    "GMS 6943": [
+        "Summer"
+    ],
+    "GMS 6950": [
+        "Summer"
+    ],
+    "GMS 7910": [
+        "Summer"
+    ],
+    "GMS 7930": [
+        "Summer"
+    ],
+    "GMS 7980": [
+        "Summer"
+    ],
+    "GRA 4423": [
+        "Summer"
+    ],
+    "HFT 3003": [
+        "Summer"
+    ],
+    "HFT 3803C": [
+        "Summer"
+    ],
+    "HFT 3861": [
+        "Summer"
+    ],
+    "HFT 3868": [
+        "Summer"
+    ],
+    "HFT 3882": [
+        "Summer"
+    ],
+    "HFT 3894": [
+        "Summer"
+    ],
+    "HFT 4277": [
+        "Summer"
+    ],
+    "HFT 4930": [
+        "Summer"
+    ],
+    "HFT 4945": [
+        "Summer"
+    ],
+    "HIM 6017": [
+        "Summer"
+    ],
+    "HIM 6018": [
+        "Summer"
+    ],
+    "HIM 6114": [
+        "Summer"
+    ],
+    "HIM 6118": [
+        "Summer"
+    ],
+    "HIM 6141": [
+        "Summer"
+    ],
+    "HIM 6217": [
+        "Summer"
+    ],
+    "HIM 6320": [
+        "Summer"
+    ],
+    "HIM 6350": [
+        "Summer"
+    ],
+    "HIM 6623": [
+        "Summer"
+    ],
+    "HIM 6628": [
+        "Summer"
+    ],
+    "HIM 6655": [
+        "Summer"
+    ],
+    "HIM 6664": [
+        "Summer"
+    ],
+    "HIM 6667": [
+        "Summer"
+    ],
+    "HIM 6840": [
+        "Summer"
+    ],
+    "HIM 6844": [
+        "Summer"
+    ],
+    "HIM 6908": [
+        "Summer"
+    ],
+    "HIM 6943": [
+        "Summer"
+    ],
+    "HIS 3308": [
+        "Summer"
+    ],
+    "HIS 3930": [
+        "Summer"
+    ],
+    "HIS 3938": [
+        "Summer"
+    ],
+    "HIS 4900": [
+        "Summer"
+    ],
+    "HIS 4936": [
+        "Summer"
+    ],
+    "HIS 6908": [
+        "Summer"
+    ],
+    "HIS 6971": [
+        "Summer"
+    ],
+    "HIS 7980": [
+        "Summer"
+    ],
+    "HLP 4710": [
+        "Summer"
+    ],
+    "HMG 6938": [
+        "Summer"
+    ],
+    "HMG 6946": [
+        "Summer"
+    ],
+    "HSC 2000": [
+        "Summer"
+    ],
+    "HSC 2100": [
+        "Summer"
+    ],
+    "HSC 2130": [
+        "Summer"
+    ],
+    "HSC 3503": [
+        "Summer"
+    ],
+    "HSC 4172": [
+        "Summer"
+    ],
+    "HSC 4211": [
+        "Summer"
+    ],
+    "HSC 4430": [
+        "Summer"
+    ],
+    "HSC 4504": [
+        "Summer"
+    ],
+    "HSC 4537": [
+        "Summer"
+    ],
+    "HSC 4551": [
+        "Summer"
+    ],
+    "HSC 4573": [
+        "Summer"
+    ],
+    "HSC 4579": [
+        "Summer"
+    ],
+    "HSC 4624": [
+        "Summer"
+    ],
+    "HSC 4630": [
+        "Summer"
+    ],
+    "HSC 4631": [
+        "Summer"
+    ],
+    "HSC 4933": [
+        "Summer"
+    ],
+    "HUM 1020": [
+        "Summer"
+    ],
+    "HUM 2250": [
+        "Summer"
+    ],
+    "HUM 2522": [
+        "Summer"
+    ],
+    "HUM 2593": [
+        "Summer"
+    ],
+    "HUM 3231": [
+        "Summer"
+    ],
+    "HUM 4905": [
+        "Summer"
+    ],
+    "HUM 6588": [
+        "Summer"
+    ],
+    "HUM 6915": [
+        "Summer"
+    ],
+    "HUM 6971": [
+        "Summer"
+    ],
+    "HUN 2201": [
+        "Summer"
+    ],
+    "HUN 3126": [
+        "Summer"
+    ],
+    "HUN 3272": [
+        "Summer"
+    ],
+    "HUN 3296": [
+        "Summer"
+    ],
+    "HUN 3403": [
+        "Summer"
+    ],
+    "IDH 2930": [
+        "Summer"
+    ],
+    "IDH 3100": [
+        "Summer"
+    ],
+    "IDH 3350": [
+        "Summer"
+    ],
+    "IDH 3400": [
+        "Summer"
+    ],
+    "IDH 3600": [
+        "Summer"
+    ],
+    "IDH 4200": [
+        "Summer"
+    ],
+    "IDH 4910": [
+        "Summer"
+    ],
+    "IDH 4950": [
+        "Summer"
+    ],
+    "IDH 4970": [
+        "Summer"
+    ],
+    "IDS 1505": [
+        "Summer"
+    ],
+    "IDS 2231": [
+        "Summer"
+    ],
+    "IDS 2378": [
+        "Summer"
+    ],
+    "IDS 2912": [
+        "Summer"
+    ],
+    "IDS 3947": [
+        "Summer"
+    ],
+    "IDS 3949": [
+        "Summer"
+    ],
+    "IDS 4903": [
+        "Summer"
+    ],
+    "IDS 4914": [
+        "Summer"
+    ],
+    "IDS 4930": [
+        "Summer"
+    ],
+    "IDS 4934": [
+        "Summer"
+    ],
+    "IDS 4942": [
+        "Summer"
+    ],
+    "IDS 4949": [
+        "Summer"
+    ],
+    "IDS 5921": [
+        "Summer"
+    ],
+    "IDS 5922": [
+        "Summer"
+    ],
+    "IDS 6208": [
+        "Summer"
+    ],
+    "IDS 6246": [
+        "Summer"
+    ],
+    "IDS 6270": [
+        "Summer"
+    ],
+    "IDS 6271": [
+        "Summer"
+    ],
+    "IDS 6275": [
+        "Summer"
+    ],
+    "IDS 6280": [
+        "Summer"
+    ],
+    "IDS 6908": [
+        "Summer"
+    ],
+    "IDS 6935": [
+        "Summer"
+    ],
+    "IDS 6940": [
+        "Summer"
+    ],
+    "IDS 6946": [
+        "Summer"
+    ],
+    "INP 4004": [
+        "Summer"
+    ],
+    "INR 3102": [
+        "Summer"
+    ],
+    "INR 3202": [
+        "Summer"
+    ],
+    "INR 4083": [
+        "Summer"
+    ],
+    "INR 4403": [
+        "Summer"
+    ],
+    "INR 4502": [
+        "Summer"
+    ],
+    "INR 4943": [
+        "Summer"
+    ],
+    "INT 3205": [
+        "Summer"
+    ],
+    "INT 3481": [
+        "Summer"
+    ],
+    "ISE 0001": [
+        "Summer"
+    ],
+    "ISE 0002": [
+        "Summer"
+    ],
+    "ISE 0004": [
+        "Summer"
+    ],
+    "ISM 3011": [
+        "Summer"
+    ],
+    "ISM 3113": [
+        "Summer"
+    ],
+    "ISM 3232": [
+        "Summer"
+    ],
+    "ISM 4041": [
+        "Summer"
+    ],
+    "ISM 4153": [
+        "Summer"
+    ],
+    "ISM 4212": [
+        "Summer"
+    ],
+    "ISM 4220": [
+        "Summer"
+    ],
+    "ISM 4300": [
+        "Summer"
+    ],
+    "ISM 4641": [
+        "Summer"
+    ],
+    "ISM 4930": [
+        "Summer"
+    ],
+    "ISM 4940": [
+        "Summer"
+    ],
+    "ISM 4970": [
+        "Summer"
+    ],
+    "ISM 6021": [
+        "Summer"
+    ],
+    "ISM 6124": [
+        "Summer"
+    ],
+    "ISM 6136": [
+        "Summer"
+    ],
+    "ISM 6155": [
+        "Summer"
+    ],
+    "ISM 6208": [
+        "Summer"
+    ],
+    "ISM 6218": [
+        "Summer"
+    ],
+    "ISM 6225": [
+        "Summer"
+    ],
+    "ISM 6316": [
+        "Summer"
+    ],
+    "ISM 6328": [
+        "Summer"
+    ],
+    "ISM 6419": [
+        "Summer"
+    ],
+    "ISM 6565": [
+        "Summer"
+    ],
+    "ISM 6577": [
+        "Summer"
+    ],
+    "ISM 6905": [
+        "Summer"
+    ],
+    "ISM 6940": [
+        "Summer"
+    ],
+    "ISM 6945": [
+        "Summer"
+    ],
+    "ISM 7930": [
+        "Summer"
+    ],
+    "ISM 7931": [
+        "Summer"
+    ],
+    "ISM 7980": [
+        "Summer"
+    ],
+    "ISS 3010": [
+        "Summer"
+    ],
+    "ISS 3300": [
+        "Summer"
+    ],
+    "ISS 3420": [
+        "Summer"
+    ],
+    "ISS 3930": [
+        "Summer"
+    ],
+    "ISS 4935": [
+        "Summer"
+    ],
+    "ISS 4940": [
+        "Summer"
+    ],
+    "ITA 1120": [
+        "Summer"
+    ],
+    "ITA 1121": [
+        "Summer"
+    ],
+    "ITA 2200": [
+        "Summer"
+    ],
+    "ITA 2240": [
+        "Summer"
+    ],
+    "ITA 4930": [
+        "Summer"
+    ],
+    "JOU 4212": [
+        "Summer"
+    ],
+    "JPN 1120": [
+        "Summer"
+    ],
+    "JPN 1121": [
+        "Summer"
+    ],
+    "JPT 4957": [
+        "Summer"
+    ],
+    "LAE 3414": [
+        "Summer"
+    ],
+    "LAE 4332": [
+        "Summer"
+    ],
+    "LAE 4343": [
+        "Summer"
+    ],
+    "LAE 4469": [
+        "Summer"
+    ],
+    "LAE 6467": [
+        "Summer"
+    ],
+    "LAE 6644": [
+        "Summer"
+    ],
+    "LAE 6793": [
+        "Summer"
+    ],
+    "LAE 6906": [
+        "Summer"
+    ],
+    "LAE 7910": [
+        "Summer"
+    ],
+    "LAE 7980": [
+        "Summer"
+    ],
+    "LAS 6971": [
+        "Summer"
+    ],
+    "LDR 2010": [
+        "Summer"
+    ],
+    "LDR 3263": [
+        "Summer"
+    ],
+    "LDR 3363": [
+        "Summer"
+    ],
+    "LDR 4104": [
+        "Summer"
+    ],
+    "LDR 4204": [
+        "Summer"
+    ],
+    "LDR 4230": [
+        "Summer"
+    ],
+    "LIN 2002": [
+        "Summer"
+    ],
+    "LIN 3003": [
+        "Summer"
+    ],
+    "LIS 2005": [
+        "Summer"
+    ],
+    "LIS 2780": [
+        "Summer"
+    ],
+    "LIS 3261": [
+        "Summer"
+    ],
+    "LIS 3353": [
+        "Summer"
+    ],
+    "LIS 3783": [
+        "Summer"
+    ],
+    "LIS 4029": [
+        "Summer"
+    ],
+    "LIS 4204": [
+        "Summer"
+    ],
+    "LIS 4414": [
+        "Summer"
+    ],
+    "LIS 4800": [
+        "Summer"
+    ],
+    "LIS 4930": [
+        "Summer"
+    ],
+    "LIS 4934": [
+        "Summer"
+    ],
+    "LIS 5020": [
+        "Summer"
+    ],
+    "LIS 5268": [
+        "Summer"
+    ],
+    "LIS 5937": [
+        "Summer"
+    ],
+    "LIS 6110": [
+        "Summer"
+    ],
+    "LIS 6271": [
+        "Summer"
+    ],
+    "LIS 6303": [
+        "Summer"
+    ],
+    "LIS 6404": [
+        "Summer"
+    ],
+    "LIS 6409": [
+        "Summer"
+    ],
+    "LIS 6511": [
+        "Summer"
+    ],
+    "LIS 6515": [
+        "Summer"
+    ],
+    "LIS 6603": [
+        "Summer"
+    ],
+    "LIS 6702": [
+        "Summer"
+    ],
+    "LIS 6703": [
+        "Summer"
+    ],
+    "LIS 6711": [
+        "Summer"
+    ],
+    "LIS 6906": [
+        "Summer"
+    ],
+    "LIS 6933": [
+        "Summer"
+    ],
+    "LIS 6946": [
+        "Summer"
+    ],
+    "LIT 2000": [
+        "Summer"
+    ],
+    "LIT 3103": [
+        "Summer"
+    ],
+    "LIT 3301": [
+        "Summer"
+    ],
+    "LIT 3353": [
+        "Summer"
+    ],
+    "MAC 1105": [
+        "Summer"
+    ],
+    "MAC 1147": [
+        "Summer"
+    ],
+    "MAC 2233": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "MAC 2241": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "MAC 2281": [
+        "Spring",
+        "Fall"
+    ],
+    "MAC 2282": [
+        "Spring",
+        "Fall"
+    ],
+    "MAC 2283": [
+        "Spring",
+        "Fall"
+    ],
+    "MAC 2311": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "MAC 2312": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "MAC 2313": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "MAD 5474": [
+        "Summer"
+    ],
+    "MAE 4326": [
+        "Summer"
+    ],
+    "MAE 4909": [
+        "Summer"
+    ],
+    "MAE 6316": [
+        "Summer"
+    ],
+    "MAE 6329": [
+        "Summer"
+    ],
+    "MAE 6906": [
+        "Summer"
+    ],
+    "MAE 7910": [
+        "Summer"
+    ],
+    "MAE 7945": [
+        "Summer"
+    ],
+    "MAE 7980": [
+        "Summer"
+    ],
+    "MAN 3025": [
+        "Summer"
+    ],
+    "MAN 3240": [
+        "Summer"
+    ],
+    "MAN 3301": [
+        "Summer"
+    ],
+    "MAN 4280": [
+        "Summer"
+    ],
+    "MAN 4282": [
+        "Summer"
+    ],
+    "MAN 4504": [
+        "Summer"
+    ],
+    "MAN 4600": [
+        "Summer"
+    ],
+    "MAN 4631": [
+        "Summer"
+    ],
+    "MAN 4737": [
+        "Summer"
+    ],
+    "MAN 4930": [
+        "Summer"
+    ],
+    "MAN 4940": [
+        "Summer"
+    ],
+    "MAN 6055": [
+        "Summer"
+    ],
+    "MAN 6121": [
+        "Summer"
+    ],
+    "MAN 6147": [
+        "Summer"
+    ],
+    "MAN 6347": [
+        "Summer"
+    ],
+    "MAN 6448": [
+        "Summer"
+    ],
+    "MAN 6601": [
+        "Summer"
+    ],
+    "MAN 6905": [
+        "Summer"
+    ],
+    "MAN 6911": [
+        "Summer"
+    ],
+    "MAP 2302": [
+        "Summer"
+    ],
+    "MAR 3023": [
+        "Summer"
+    ],
+    "MAR 3400": [
+        "Summer"
+    ],
+    "MAR 3613": [
+        "Summer"
+    ],
+    "MAR 3700": [
+        "Summer"
+    ],
+    "MAR 4156": [
+        "Summer"
+    ],
+    "MAR 4333": [
+        "Summer"
+    ],
+    "MAR 4403": [
+        "Summer"
+    ],
+    "MAR 4503": [
+        "Summer"
+    ],
+    "MAR 4824": [
+        "Summer"
+    ],
+    "MAR 4903": [
+        "Summer"
+    ],
+    "MAR 4905": [
+        "Summer"
+    ],
+    "MAR 4933": [
+        "Summer"
+    ],
+    "MAR 4940": [
+        "Summer"
+    ],
+    "MAR 4970": [
+        "Summer"
+    ],
+    "MAR 6158": [
+        "Summer"
+    ],
+    "MAR 6336": [
+        "Summer"
+    ],
+    "MAR 6646": [
+        "Summer"
+    ],
+    "MAR 6815": [
+        "Summer"
+    ],
+    "MAR 6816": [
+        "Summer"
+    ],
+    "MAR 6907": [
+        "Summer"
+    ],
+    "MAR 6916": [
+        "Summer"
+    ],
+    "MAR 7910": [
+        "Summer"
+    ],
+    "MAR 7980": [
+        "Summer"
+    ],
+    "MAS 3114": [
+        "Summer"
+    ],
+    "MAT 1033": [
+        "Summer"
+    ],
+    "MAT 4930": [
+        "Summer"
+    ],
+    "MAT 6908": [
+        "Summer"
+    ],
+    "MAT 6971": [
+        "Summer"
+    ],
+    "MAT 7980": [
+        "Summer"
+    ],
+    "MCB 2000": [
+        "Summer"
+    ],
+    "MCB 2000L": [
+        "Summer"
+    ],
+    "MCB 3020": [
+        "Summer"
+    ],
+    "MCB 3020L": [
+        "Summer"
+    ],
+    "MCB 3410": [
+        "Summer"
+    ],
+    "MCB 4905": [
+        "Summer"
+    ],
+    "MEL 9995": [
+        "Summer"
+    ],
+    "MEL 9997": [
+        "Summer"
+    ],
+    "MEL 9998": [
+        "Summer"
+    ],
+    "MGF 1106": [
+        "Summer"
+    ],
+    "MGF 3301": [
+        "Summer"
+    ],
+    "MHS 2031": [
+        "Summer"
+    ],
+    "MHS 3063": [
+        "Summer"
+    ],
+    "MHS 3204": [
+        "Summer"
+    ],
+    "MHS 3411": [
+        "Summer"
+    ],
+    "MHS 4022": [
+        "Summer"
+    ],
+    "MHS 4023": [
+        "Summer"
+    ],
+    "MHS 4074": [
+        "Summer"
+    ],
+    "MHS 4202": [
+        "Summer"
+    ],
+    "MHS 4204": [
+        "Summer"
+    ],
+    "MHS 4206": [
+        "Summer"
+    ],
+    "MHS 4208": [
+        "Summer"
+    ],
+    "MHS 4408": [
+        "Summer"
+    ],
+    "MHS 4412": [
+        "Summer"
+    ],
+    "MHS 4425": [
+        "Summer"
+    ],
+    "MHS 4434": [
+        "Summer"
+    ],
+    "MHS 4452": [
+        "Summer"
+    ],
+    "MHS 4453": [
+        "Summer"
+    ],
+    "MHS 4454": [
+        "Summer"
+    ],
+    "MHS 4455": [
+        "Summer"
+    ],
+    "MHS 4490": [
+        "Summer"
+    ],
+    "MHS 4703": [
+        "Summer"
+    ],
+    "MHS 4704": [
+        "Summer"
+    ],
+    "MHS 4723": [
+        "Summer"
+    ],
+    "MHS 4906": [
+        "Summer"
+    ],
+    "MHS 4931": [
+        "Summer"
+    ],
+    "MHS 4943": [
+        "Summer"
+    ],
+    "MHS 5480": [
+        "Summer"
+    ],
+    "MHS 6068": [
+        "Summer"
+    ],
+    "MHS 6070": [
+        "Summer"
+    ],
+    "MHS 6095": [
+        "Summer"
+    ],
+    "MHS 6105": [
+        "Summer"
+    ],
+    "MHS 6201": [
+        "Summer"
+    ],
+    "MHS 6311": [
+        "Summer"
+    ],
+    "MHS 6340": [
+        "Summer"
+    ],
+    "MHS 6410": [
+        "Summer"
+    ],
+    "MHS 6418": [
+        "Summer"
+    ],
+    "MHS 6430": [
+        "Summer"
+    ],
+    "MHS 6456": [
+        "Summer"
+    ],
+    "MHS 6470": [
+        "Summer"
+    ],
+    "MHS 6508": [
+        "Summer"
+    ],
+    "MHS 6605": [
+        "Summer"
+    ],
+    "MHS 6616": [
+        "Summer"
+    ],
+    "MHS 6627": [
+        "Summer"
+    ],
+    "MHS 6645": [
+        "Summer"
+    ],
+    "MHS 6711": [
+        "Summer"
+    ],
+    "MHS 6780": [
+        "Summer"
+    ],
+    "MHS 6821": [
+        "Summer"
+    ],
+    "MHS 6906": [
+        "Summer"
+    ],
+    "MHS 6915": [
+        "Summer"
+    ],
+    "MHS 6937": [
+        "Summer"
+    ],
+    "MHS 6940": [
+        "Summer"
+    ],
+    "MHS 6941": [
+        "Summer"
+    ],
+    "MHS 6947": [
+        "Summer"
+    ],
+    "MHS 6971": [
+        "Summer"
+    ],
+    "MHS 6972": [
+        "Summer"
+    ],
+    "MHS 7748": [
+        "Summer"
+    ],
+    "MHS 7926": [
+        "Summer"
+    ],
+    "MHS 7980": [
+        "Summer"
+    ],
+    "MLS 4038": [
+        "Summer"
+    ],
+    "MLS 4860": [
+        "Summer"
+    ],
+    "MLS 4861": [
+        "Summer"
+    ],
+    "MLS 4866": [
+        "Summer"
+    ],
+    "MMC 2100": [
+        "Summer"
+    ],
+    "MMC 3127C": [
+        "Summer"
+    ],
+    "MMC 3602": [
+        "Summer"
+    ],
+    "MMC 3734": [
+        "Summer"
+    ],
+    "MMC 4208": [
+        "Summer"
+    ],
+    "MMC 4900": [
+        "Summer"
+    ],
+    "MMC 4910": [
+        "Summer"
+    ],
+    "MMC 4936": [
+        "Summer"
+    ],
+    "MMC 4945": [
+        "Summer"
+    ],
+    "MMC 6900": [
+        "Summer"
+    ],
+    "MMC 6910": [
+        "Summer"
+    ],
+    "MMC 6936": [
+        "Summer"
+    ],
+    "MMC 6945": [
+        "Summer"
+    ],
+    "MMC 6950": [
+        "Summer"
+    ],
+    "MMC 6971": [
+        "Summer"
+    ],
+    "MUE 7980": [
+        "Summer"
+    ],
+    "MUH 3016": [
+        "Summer"
+    ],
+    "MUL 2010": [
+        "Summer"
+    ],
+    "MUL 3001": [
+        "Summer"
+    ],
+    "MUS 4905": [
+        "Summer"
+    ],
+    "MUS 4930": [
+        "Summer"
+    ],
+    "MUS 5905": [
+        "Summer"
+    ],
+    "MUS 6906": [
+        "Summer"
+    ],
+    "MUS 6910": [
+        "Summer"
+    ],
+    "NEB 0001": [
+        "Summer"
+    ],
+    "NGR 6064C": [
+        "Summer"
+    ],
+    "NGR 6207": [
+        "Summer"
+    ],
+    "NGR 6207L": [
+        "Summer"
+    ],
+    "NGR 6210": [
+        "Summer"
+    ],
+    "NGR 6210L": [
+        "Summer"
+    ],
+    "NGR 6232": [
+        "Summer"
+    ],
+    "NGR 6232L": [
+        "Summer"
+    ],
+    "NGR 6234": [
+        "Summer"
+    ],
+    "NGR 6244": [
+        "Summer"
+    ],
+    "NGR 6244L": [
+        "Summer"
+    ],
+    "NGR 6301": [
+        "Summer"
+    ],
+    "NGR 6301L": [
+        "Summer"
+    ],
+    "NGR 6302": [
+        "Summer"
+    ],
+    "NGR 6302L": [
+        "Summer"
+    ],
+    "NGR 6342": [
+        "Summer"
+    ],
+    "NGR 6400": [
+        "Summer"
+    ],
+    "NGR 6422": [
+        "Summer"
+    ],
+    "NGR 6423": [
+        "Summer"
+    ],
+    "NGR 6431": [
+        "Summer"
+    ],
+    "NGR 6433": [
+        "Summer"
+    ],
+    "NGR 6434": [
+        "Summer"
+    ],
+    "NGR 6436": [
+        "Summer"
+    ],
+    "NGR 6441L": [
+        "Summer"
+    ],
+    "NGR 6472": [
+        "Summer"
+    ],
+    "NGR 6474C": [
+        "Summer"
+    ],
+    "NGR 6613": [
+        "Summer"
+    ],
+    "NGR 6613L": [
+        "Summer"
+    ],
+    "NGR 6638": [
+        "Summer"
+    ],
+    "NGR 6673": [
+        "Summer"
+    ],
+    "NGR 6718": [
+        "Summer"
+    ],
+    "NGR 6803": [
+        "Summer"
+    ],
+    "NGR 6947": [
+        "Summer"
+    ],
+    "NGR 7126": [
+        "Summer"
+    ],
+    "NGR 7766": [
+        "Summer"
+    ],
+    "NGR 7767": [
+        "Summer"
+    ],
+    "NGR 7815": [
+        "Summer"
+    ],
+    "NGR 7837": [
+        "Summer"
+    ],
+    "NGR 7848": [
+        "Summer"
+    ],
+    "NGR 7874": [
+        "Summer"
+    ],
+    "NGR 7892": [
+        "Summer"
+    ],
+    "NGR 7915": [
+        "Summer"
+    ],
+    "NGR 7932": [
+        "Summer"
+    ],
+    "NGR 7955C": [
+        "Summer"
+    ],
+    "NGR 7956C": [
+        "Summer"
+    ],
+    "NGR 7957C": [
+        "Summer"
+    ],
+    "NGR 7958C": [
+        "Summer"
+    ],
+    "NGR 7980": [
+        "Summer"
+    ],
+    "NSP 3875": [
+        "Summer"
+    ],
+    "NUR 3026": [
+        "Summer"
+    ],
+    "NUR 3026L": [
+        "Summer"
+    ],
+    "NUR 3027L": [
+        "Summer"
+    ],
+    "NUR 3066": [
+        "Summer"
+    ],
+    "NUR 3066L": [
+        "Summer"
+    ],
+    "NUR 3125": [
+        "Summer"
+    ],
+    "NUR 3145": [
+        "Summer"
+    ],
+    "NUR 3225": [
+        "Summer"
+    ],
+    "NUR 3225L": [
+        "Summer"
+    ],
+    "NUR 3825": [
+        "Summer"
+    ],
+    "NUR 4165": [
+        "Summer"
+    ],
+    "NUR 4227": [
+        "Summer"
+    ],
+    "NUR 4227L": [
+        "Summer"
+    ],
+    "NUR 4285": [
+        "Summer"
+    ],
+    "NUR 4467": [
+        "Summer"
+    ],
+    "NUR 4467L": [
+        "Summer"
+    ],
+    "NUR 4535": [
+        "Summer"
+    ],
+    "NUR 4535L": [
+        "Summer"
+    ],
+    "NUR 4635": [
+        "Summer"
+    ],
+    "NUR 4635L": [
+        "Summer"
+    ],
+    "NUR 4827": [
+        "Summer"
+    ],
+    "NUR 4948L": [
+        "Summer"
+    ],
+    "OCB 3108": [
+        "Summer"
+    ],
+    "OCE 2001": [
+        "Summer"
+    ],
+    "OCE 4930": [
+        "Summer"
+    ],
+    "OCE 6908": [
+        "Summer"
+    ],
+    "OCE 6940C": [
+        "Summer"
+    ],
+    "OCE 6971": [
+        "Summer"
+    ],
+    "OCE 7910": [
+        "Summer"
+    ],
+    "OCE 7980": [
+        "Summer"
+    ],
+    "ORI 3004": [
+        "Summer"
+    ],
+    "PAD 3003": [
+        "Summer"
+    ],
+    "PAD 5035": [
+        "Summer"
+    ],
+    "PAD 6307": [
+        "Summer"
+    ],
+    "PAD 6710": [
+        "Summer"
+    ],
+    "PAD 6934": [
+        "Summer"
+    ],
+    "PAD 6946": [
+        "Summer"
+    ],
+    "PAS 9995": [
+        "Summer"
+    ],
+    "PAS 9996": [
+        "Summer"
+    ],
+    "PCB 3023": [
+        "Summer"
+    ],
+    "PCB 3023L": [
+        "Summer"
+    ],
+    "PCB 3043": [
+        "Summer"
+    ],
+    "PCB 3043L": [
+        "Summer"
+    ],
+    "PCB 3063": [
+        "Summer"
+    ],
+    "PCB 3063L": [
+        "Summer"
+    ],
+    "PCB 3712": [
+        "Summer"
+    ],
+    "PCB 3713L": [
+        "Summer"
+    ],
+    "PCB 4024": [
+        "Summer"
+    ],
+    "PCB 4109": [
+        "Summer"
+    ],
+    "PCB 4402": [
+        "Summer"
+    ],
+    "PCB 4674": [
+        "Summer"
+    ],
+    "PCB 6910": [
+        "Summer"
+    ],
+    "PET 3312": [
+        "Summer"
+    ],
+    "PET 3361": [
+        "Summer"
+    ],
+    "PET 3940": [
+        "Summer"
+    ],
+    "PET 4742": [
+        "Summer"
+    ],
+    "PET 4765": [
+        "Summer"
+    ],
+    "PET 4941": [
+        "Summer"
+    ],
+    "PET 5769": [
+        "Summer"
+    ],
+    "PET 6216": [
+        "Summer"
+    ],
+    "PET 6419": [
+        "Summer"
+    ],
+    "PET 6802": [
+        "Summer"
+    ],
+    "PET 6910L": [
+        "Summer"
+    ],
+    "PGY 2401C": [
+        "Summer"
+    ],
+    "PGY 3410C": [
+        "Summer"
+    ],
+    "PGY 3930C": [
+        "Summer"
+    ],
+    "PHA 6119": [
+        "Summer"
+    ],
+    "PHA 6124": [
+        "Summer"
+    ],
+    "PHA 6146": [
+        "Summer"
+    ],
+    "PHA 6148": [
+        "Summer"
+    ],
+    "PHA 6185": [
+        "Summer"
+    ],
+    "PHA 6186": [
+        "Summer"
+    ],
+    "PHA 6225": [
+        "Summer"
+    ],
+    "PHA 6245": [
+        "Summer"
+    ],
+    "PHA 6277": [
+        "Summer"
+    ],
+    "PHA 6336": [
+        "Summer"
+    ],
+    "PHA 6449": [
+        "Summer"
+    ],
+    "PHA 6621": [
+        "Summer"
+    ],
+    "PHA 6755": [
+        "Summer"
+    ],
+    "PHA 6797": [
+        "Summer"
+    ],
+    "PHA 6907": [
+        "Summer"
+    ],
+    "PHA 6916": [
+        "Summer"
+    ],
+    "PHA 6952": [
+        "Summer"
+    ],
+    "PHA 6971": [
+        "Summer"
+    ],
+    "PHA 7930": [
+        "Summer"
+    ],
+    "PHA 9996": [
+        "Summer"
+    ],
+    "PHA 9997": [
+        "Summer"
+    ],
+    "PHA 9998": [
+        "Summer"
+    ],
+    "PHC 2100": [
+        "Summer"
+    ],
+    "PHC 3302": [
+        "Summer"
+    ],
+    "PHC 3320": [
+        "Summer"
+    ],
+    "PHC 4030": [
+        "Summer"
+    ],
+    "PHC 4031": [
+        "Summer"
+    ],
+    "PHC 4032": [
+        "Summer"
+    ],
+    "PHC 4069": [
+        "Summer"
+    ],
+    "PHC 4101": [
+        "Summer"
+    ],
+    "PHC 4116": [
+        "Summer"
+    ],
+    "PHC 4117": [
+        "Summer"
+    ],
+    "PHC 4464": [
+        "Summer"
+    ],
+    "PHC 4472": [
+        "Summer"
+    ],
+    "PHC 4720": [
+        "Summer"
+    ],
+    "PHC 4755": [
+        "Summer"
+    ],
+    "PHC 4931": [
+        "Summer"
+    ],
+    "PHC 4941": [
+        "Summer"
+    ],
+    "PHC 6007": [
+        "Summer"
+    ],
+    "PHC 6008": [
+        "Summer"
+    ],
+    "PHC 6020": [
+        "Summer"
+    ],
+    "PHC 6043": [
+        "Summer"
+    ],
+    "PHC 6051": [
+        "Summer"
+    ],
+    "PHC 6063": [
+        "Summer"
+    ],
+    "PHC 6081": [
+        "Summer"
+    ],
+    "PHC 6147": [
+        "Summer"
+    ],
+    "PHC 6186": [
+        "Summer"
+    ],
+    "PHC 6194": [
+        "Summer"
+    ],
+    "PHC 6314": [
+        "Summer"
+    ],
+    "PHC 6319": [
+        "Summer"
+    ],
+    "PHC 6345": [
+        "Summer"
+    ],
+    "PHC 6350": [
+        "Summer"
+    ],
+    "PHC 6364": [
+        "Summer"
+    ],
+    "PHC 6369": [
+        "Summer"
+    ],
+    "PHC 6373": [
+        "Summer"
+    ],
+    "PHC 6413": [
+        "Summer"
+    ],
+    "PHC 6460": [
+        "Summer"
+    ],
+    "PHC 6514": [
+        "Summer"
+    ],
+    "PHC 6517": [
+        "Summer"
+    ],
+    "PHC 6521": [
+        "Summer"
+    ],
+    "PHC 6522": [
+        "Summer"
+    ],
+    "PHC 6550": [
+        "Summer"
+    ],
+    "PHC 6585": [
+        "Summer"
+    ],
+    "PHC 6586": [
+        "Summer"
+    ],
+    "PHC 6589": [
+        "Summer"
+    ],
+    "PHC 6674": [
+        "Summer"
+    ],
+    "PHC 6701": [
+        "Summer"
+    ],
+    "PHC 6708": [
+        "Summer"
+    ],
+    "PHC 6725": [
+        "Summer"
+    ],
+    "PHC 6765": [
+        "Summer"
+    ],
+    "PHC 6907": [
+        "Summer"
+    ],
+    "PHC 6917": [
+        "Summer"
+    ],
+    "PHC 6934": [
+        "Summer"
+    ],
+    "PHC 6940": [
+        "Summer"
+    ],
+    "PHC 6941": [
+        "Summer"
+    ],
+    "PHC 6943": [
+        "Summer"
+    ],
+    "PHC 6945": [
+        "Summer"
+    ],
+    "PHC 6949": [
+        "Summer"
+    ],
+    "PHC 6971": [
+        "Summer"
+    ],
+    "PHC 6977": [
+        "Summer"
+    ],
+    "PHC 7098": [
+        "Summer"
+    ],
+    "PHC 7103": [
+        "Summer"
+    ],
+    "PHC 7156": [
+        "Summer"
+    ],
+    "PHC 7405": [
+        "Summer"
+    ],
+    "PHC 7437": [
+        "Summer"
+    ],
+    "PHC 7466": [
+        "Summer"
+    ],
+    "PHC 7504": [
+        "Summer"
+    ],
+    "PHC 7563": [
+        "Summer"
+    ],
+    "PHC 7564": [
+        "Summer"
+    ],
+    "PHC 7702": [
+        "Summer"
+    ],
+    "PHC 7908": [
+        "Summer"
+    ],
+    "PHC 7910": [
+        "Summer"
+    ],
+    "PHC 7919": [
+        "Summer"
+    ],
+    "PHC 7932": [
+        "Summer"
+    ],
+    "PHC 7935": [
+        "Summer"
+    ],
+    "PHC 7980": [
+        "Summer"
+    ],
+    "PHI 1103": [
+        "Summer"
+    ],
+    "PHI 1600": [
+        "Summer"
+    ],
+    "PHI 2010": [
+        "Summer"
+    ],
+    "PHI 3633": [
+        "Summer"
+    ],
+    "PHI 4320": [
+        "Summer"
+    ],
+    "PHI 4905": [
+        "Summer"
+    ],
+    "PHI 6908": [
+        "Summer"
+    ],
+    "PHI 7980": [
+        "Summer"
+    ],
+    "PHY 2020": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2036": [
+        "Spring"
+    ],
+    "PHY 2048": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2048L": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2049": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2049L": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2053": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2053L": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2054": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2054L": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2060": [
+        "Spring",
+        "Fall"
+    ],
+    "PHY 2061": [
+        "Spring",
+        "Fall"
+    ],
+    "PHY 3101": [
+        "Spring",
+        "Fall"
+    ],
+    "PHY 4523": [
+        "Spring"
+    ],
+    "PHY 4910": [
+        "Summer"
+    ],
+    "PHY 5937": [
+        "Spring"
+    ],
+    "PHY 6909": [
+        "Summer"
+    ],
+    "PHY 6911": [
+        "Summer"
+    ],
+    "PHY 6971": [
+        "Summer"
+    ],
+    "PHY 7910": [
+        "Summer"
+    ],
+    "PHY 7980": [
+        "Summer"
+    ],
+    "PHZ 7940": [
+        "Summer"
+    ],
+    "POS 2041": [
+        "Summer"
+    ],
+    "POS 2112": [
+        "Summer"
+    ],
+    "POS 3182": [
+        "Summer"
+    ],
+    "POS 3713": [
+        "Summer"
+    ],
+    "POS 3931": [
+        "Summer"
+    ],
+    "POS 4910": [
+        "Summer"
+    ],
+    "POS 4941": [
+        "Summer"
+    ],
+    "POS 6909": [
+        "Summer"
+    ],
+    "POS 6919": [
+        "Summer"
+    ],
+    "POS 7980": [
+        "Summer"
+    ],
+    "POT 3003": [
+        "Summer"
+    ],
+    "PPE 4003": [
+        "Summer"
+    ],
+    "PSB 3444": [
+        "Summer"
+    ],
+    "PSB 4004C": [
+        "Summer"
+    ],
+    "PSY 2012": [
+        "Summer"
+    ],
+    "PSY 3204": [
+        "Summer"
+    ],
+    "PSY 3213": [
+        "Summer"
+    ],
+    "PSY 4205": [
+        "Summer"
+    ],
+    "PSY 4913": [
+        "Summer"
+    ],
+    "PSY 4931": [
+        "Summer"
+    ],
+    "PSY 6917": [
+        "Summer"
+    ],
+    "PSY 6946": [
+        "Summer"
+    ],
+    "PSY 6971": [
+        "Summer"
+    ],
+    "PSY 7918": [
+        "Summer"
+    ],
+    "PSY 7980": [
+        "Summer"
+    ],
+    "PUP 4002": [
+        "Summer"
+    ],
+    "PUR 3000": [
+        "Summer"
+    ],
+    "PUR 4801": [
+        "Summer"
+    ],
+    "QMB 2100": [
+        "Summer"
+    ],
+    "QMB 3200": [
+        "Summer"
+    ],
+    "QMB 6304": [
+        "Summer"
+    ],
+    "QMB 6305": [
+        "Summer"
+    ],
+    "QMB 6358": [
+        "Summer"
+    ],
+    "QMB 6603": [
+        "Summer"
+    ],
+    "QMB 7557": [
+        "Summer"
+    ],
+    "RCS 4051": [
+        "Summer"
+    ],
+    "RCS 4452": [
+        "Summer"
+    ],
+    "RCS 4453": [
+        "Summer"
+    ],
+    "RCS 4503": [
+        "Summer"
+    ],
+    "RCS 5106": [
+        "Summer"
+    ],
+    "RCS 5450": [
+        "Summer"
+    ],
+    "RCS 6255": [
+        "Summer"
+    ],
+    "RCS 6407": [
+        "Summer"
+    ],
+    "RCS 6458": [
+        "Summer"
+    ],
+    "RCS 6476": [
+        "Summer"
+    ],
+    "RCS 6510": [
+        "Summer"
+    ],
+    "RCS 6643": [
+        "Summer"
+    ],
+    "RCS 6740": [
+        "Summer"
+    ],
+    "RCS 6803": [
+        "Summer"
+    ],
+    "RCS 6906": [
+        "Summer"
+    ],
+    "RCS 6930": [
+        "Summer"
+    ],
+    "RCS 6971": [
+        "Summer"
+    ],
+    "RED 4312": [
+        "Summer"
+    ],
+    "RED 4333": [
+        "Summer"
+    ],
+    "RED 4724": [
+        "Summer"
+    ],
+    "RED 6316": [
+        "Summer"
+    ],
+    "RED 6365": [
+        "Summer"
+    ],
+    "RED 6449": [
+        "Summer"
+    ],
+    "RED 6656": [
+        "Summer"
+    ],
+    "RED 6846": [
+        "Summer"
+    ],
+    "RED 7910": [
+        "Summer"
+    ],
+    "RED 7980": [
+        "Summer"
+    ],
+    "REE 4940": [
+        "Summer"
+    ],
+    "REL 2300": [
+        "Summer"
+    ],
+    "REL 3167": [
+        "Summer"
+    ],
+    "REL 3375": [
+        "Summer"
+    ],
+    "REL 3850": [
+        "Summer"
+    ],
+    "REL 4911": [
+        "Summer"
+    ],
+    "RLG 6906": [
+        "Summer"
+    ],
+    "RLG 6938": [
+        "Summer"
+    ],
+    "RLG 6971": [
+        "Summer"
+    ],
+    "RMI 3004": [
+        "Summer"
+    ],
+    "RMI 4941": [
+        "Summer"
+    ],
+    "RTV 2100": [
+        "Summer"
+    ],
+    "RTV 4321": [
+        "Summer"
+    ],
+    "SCE 4310": [
+        "Summer"
+    ],
+    "SCE 6735": [
+        "Summer"
+    ],
+    "SCE 6738": [
+        "Summer"
+    ],
+    "SCE 6836": [
+        "Summer"
+    ],
+    "SCE 6838": [
+        "Summer"
+    ],
+    "SCE 6906": [
+        "Summer"
+    ],
+    "SCE 7910": [
+        "Summer"
+    ],
+    "SCE 7980": [
+        "Summer"
+    ],
+    "SCM 4941": [
+        "Summer"
+    ],
+    "SCM 4950": [
+        "Summer"
+    ],
+    "SCM 6955": [
+        "Summer"
+    ],
+    "SDS 3341": [
+        "Summer"
+    ],
+    "SDS 6344": [
+        "Summer"
+    ],
+    "SDS 6648": [
+        "Summer"
+    ],
+    "SDS 7830": [
+        "Summer"
+    ],
+    "SLS 1107": [
+        "Summer"
+    ],
+    "SLS 2901": [
+        "Summer"
+    ],
+    "SLS 3275": [
+        "Summer"
+    ],
+    "SLS 3308": [
+        "Summer"
+    ],
+    "SLS 3717": [
+        "Summer"
+    ],
+    "SOP 4004": [
+        "Summer"
+    ],
+    "SOP 4723": [
+        "Summer"
+    ],
+    "SOP 6709": [
+        "Summer"
+    ],
+    "SOW 3203": [
+        "Summer"
+    ],
+    "SOW 3802": [
+        "Summer"
+    ],
+    "SOW 3804": [
+        "Summer"
+    ],
+    "SOW 4134": [
+        "Summer"
+    ],
+    "SOW 4930": [
+        "Summer"
+    ],
+    "SOW 6116": [
+        "Summer"
+    ],
+    "SOW 6124": [
+        "Summer"
+    ],
+    "SOW 6126": [
+        "Summer"
+    ],
+    "SOW 6128": [
+        "Summer"
+    ],
+    "SOW 6186": [
+        "Summer"
+    ],
+    "SOW 6235": [
+        "Summer"
+    ],
+    "SOW 6236": [
+        "Summer"
+    ],
+    "SOW 6342": [
+        "Summer"
+    ],
+    "SOW 6362": [
+        "Summer"
+    ],
+    "SOW 6534": [
+        "Summer"
+    ],
+    "SOW 6555": [
+        "Summer"
+    ],
+    "SOW 6557": [
+        "Summer"
+    ],
+    "SOW 6558": [
+        "Summer"
+    ],
+    "SOW 6900": [
+        "Summer"
+    ],
+    "SOW 6931": [
+        "Summer"
+    ],
+    "SOW 7919": [
+        "Summer"
+    ],
+    "SOW 7980": [
+        "Summer"
+    ],
+    "SOW 8907": [
+        "Summer"
+    ],
+    "SPA 3002": [
+        "Summer"
+    ],
+    "SPA 3011": [
+        "Summer"
+    ],
+    "SPA 3310": [
+        "Summer"
+    ],
+    "SPA 3470": [
+        "Summer"
+    ],
+    "SPA 4104": [
+        "Summer"
+    ],
+    "SPA 5506": [
+        "Summer"
+    ],
+    "SPA 6211": [
+        "Summer"
+    ],
+    "SPA 6253": [
+        "Summer"
+    ],
+    "SPA 6320": [
+        "Summer"
+    ],
+    "SPA 6324": [
+        "Summer"
+    ],
+    "SPA 6341": [
+        "Summer"
+    ],
+    "SPA 6393": [
+        "Summer"
+    ],
+    "SPA 6404": [
+        "Summer"
+    ],
+    "SPA 6505": [
+        "Summer"
+    ],
+    "SPA 6508": [
+        "Summer"
+    ],
+    "SPA 6511": [
+        "Summer"
+    ],
+    "SPA 6559": [
+        "Summer"
+    ],
+    "SPA 6805": [
+        "Summer"
+    ],
+    "SPA 6906": [
+        "Summer"
+    ],
+    "SPA 6910": [
+        "Summer"
+    ],
+    "SPA 6971": [
+        "Summer"
+    ],
+    "SPA 7330": [
+        "Summer"
+    ],
+    "SPA 7834": [
+        "Summer"
+    ],
+    "SPA 7980": [
+        "Summer"
+    ],
+    "SPB 6946": [
+        "Summer"
+    ],
+    "SPC 2608": [
+        "Summer"
+    ],
+    "SPC 3301": [
+        "Summer"
+    ],
+    "SPC 3544": [
+        "Summer"
+    ],
+    "SPC 6903": [
+        "Summer"
+    ],
+    "SPC 6913": [
+        "Summer"
+    ],
+    "SPC 6971": [
+        "Summer"
+    ],
+    "SPC 7900": [
+        "Summer"
+    ],
+    "SPC 7980": [
+        "Summer"
+    ],
+    "SPM 3012": [
+        "Summer"
+    ],
+    "SPN 1120": [
+        "Summer"
+    ],
+    "SPN 1121": [
+        "Summer"
+    ],
+    "SPN 2200": [
+        "Summer"
+    ],
+    "SPN 2201": [
+        "Summer"
+    ],
+    "SPN 2240": [
+        "Summer"
+    ],
+    "SPN 3300": [
+        "Summer"
+    ],
+    "SPN 4301": [
+        "Summer"
+    ],
+    "SPN 4470": [
+        "Summer"
+    ],
+    "SPS 6101": [
+        "Summer"
+    ],
+    "SPS 6947": [
+        "Summer"
+    ],
+    "SPS 6971": [
+        "Summer"
+    ],
+    "SPS 7910": [
+        "Summer"
+    ],
+    "SPS 7980": [
+        "Summer"
+    ],
+    "SPW 4930": [
+        "Summer"
+    ],
+    "SPW 5934": [
+        "Summer"
+    ],
+    "SSE 6617": [
+        "Summer"
+    ],
+    "SSE 6906": [
+        "Summer"
+    ],
+    "SSE 6932": [
+        "Summer"
+    ],
+    "SSE 7710": [
+        "Summer"
+    ],
+    "SSE 7910": [
+        "Summer"
+    ],
+    "SSE 7980": [
+        "Summer"
+    ],
+    "STA 2023": [
+        "Summer"
+    ],
+    "STA 2122": [
+        "Summer"
+    ],
+    "STA 4102": [
+        "Summer"
+    ],
+    "SUR 2101C": [
+        "Summer"
+    ],
+    "SYA 3110": [
+        "Summer"
+    ],
+    "SYA 3300": [
+        "Summer"
+    ],
+    "SYA 4930": [
+        "Summer"
+    ],
+    "SYA 4935": [
+        "Summer"
+    ],
+    "SYA 6909": [
+        "Summer"
+    ],
+    "SYA 6971": [
+        "Summer"
+    ],
+    "SYA 7980": [
+        "Summer"
+    ],
+    "SYA 7988": [
+        "Summer"
+    ],
+    "SYD 3700": [
+        "Summer"
+    ],
+    "SYG 2000": [
+        "Summer"
+    ],
+    "SYO 4400": [
+        "Summer"
+    ],
+    "SYP 3000": [
+        "Summer"
+    ],
+    "TAX 4001": [
+        "Summer"
+    ],
+    "TAX 5015": [
+        "Summer"
+    ],
+    "TAX 6065": [
+        "Summer"
+    ],
+    "THE 2000": [
+        "Summer"
+    ],
+    "THE 2252": [
+        "Summer"
+    ],
+    "THE 4480": [
+        "Summer"
+    ],
+    "THE 4574": [
+        "Summer"
+    ],
+    "THE 4905": [
+        "Summer"
+    ],
+    "THE 4930": [
+        "Summer"
+    ],
+    "TPA 3296": [
+        "Summer"
+    ],
+    "TPP 3230": [
+        "Summer"
+    ],
+    "TSL 4324": [
+        "Summer"
+    ],
+    "TSL 5085": [
+        "Summer"
+    ],
+    "TSL 5325": [
+        "Summer"
+    ],
+    "TSL 6253": [
+        "Summer"
+    ],
+    "TSL 6700": [
+        "Summer"
+    ],
+    "TSL 7910": [
+        "Summer"
+    ],
+    "TSL 7980": [
+        "Summer"
+    ],
+    "URP 4052": [
+        "Summer"
+    ],
+    "URP 6235": [
+        "Summer"
+    ],
+    "URP 6930": [
+        "Summer"
+    ],
+    "URP 6940": [
+        "Summer"
+    ],
+    "Unnamed Course (Empty Name)": [
+        "Summer",
+        "Spring",
+        "Fall"
+    ],
+    "VIC 3001": [
+        "Summer"
+    ],
+    "WOH 2022": [
+        "Summer"
+    ],
+    "WOH 3245": [
+        "Summer"
+    ],
+    "WST 2250": [
+        "Summer"
+    ],
+    "WST 2600": [
+        "Summer"
+    ],
+    "WST 3015": [
+        "Summer"
+    ],
+    "WST 3324": [
+        "Summer"
+    ],
+    "WST 3334": [
+        "Summer"
+    ],
+    "WST 3602": [
+        "Summer"
+    ],
+    "WST 4522": [
+        "Summer"
+    ],
+    "WST 4910": [
+        "Summer"
+    ],
+    "WST 6900": [
+        "Summer"
+    ],
+    "WST 6971": [
+        "Summer"
+    ],
+    "ZOO 4485": [
+        "Summer"
+    ]
+}

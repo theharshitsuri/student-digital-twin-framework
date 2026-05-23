@@ -1,0 +1,26 @@
+{
+  "phase": "phase2",
+  "passed": true,
+  "results": [
+    {
+      "name": "grade_distribution_contract",
+      "passed": true,
+      "details": "distribution_sum=1.0, expected_grade_points=2.6684"
+    },
+    {
+      "name": "morning_penalty_response",
+      "passed": true,
+      "details": "early=2.6684, later=2.92"
+    },
+    {
+      "name": "retention_bounds_and_signal",
+      "passed": true,
+      "details": "S1002 risk=0.12, S1003 risk=0.23"
+    },
+    {
+      "name": "course_policy_ranking_and_exclusion",
+      "passed": true,
+      "details": "returned=[{'course': 'COP 4600', 'section': 'SEC-11', 'score': 0.755}, {'course': 'COP 4600', 'section': 'SEC-08', 'score': 0.1295}]"
+    }
+  ]
+}

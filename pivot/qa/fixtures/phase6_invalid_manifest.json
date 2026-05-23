@@ -1,0 +1,30 @@
+{
+  "grade_predictor": {
+    "implementation": "fixed_distribution",
+    "parameters": {
+      "distribution": {
+        "A": 0.1,
+        "B": -0.2,
+        "C": 0.4,
+        "D": 0.2,
+        "F": 0.1
+      }
+    }
+  },
+  "retention_predictor": {
+    "implementation": "threshold_retention",
+    "parameters": {
+      "low_gpa_risk": 0.6,
+      "default_risk": 0.1,
+      "cutoff_gpa": 2.8
+    }
+  },
+  "course_choice_policy": {
+    "implementation": "weighted_policy",
+    "parameters": {
+      "late_start_bonus": 0.3,
+      "friend_bonus": 0.25,
+      "early_penalty": 0.2
+    }
+  }
+}

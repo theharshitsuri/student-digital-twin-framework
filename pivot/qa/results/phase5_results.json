@@ -1,0 +1,21 @@
+{
+  "phase": "phase5",
+  "passed": true,
+  "results": [
+    {
+      "name": "alias_mapping",
+      "passed": true,
+      "details": "{'id': 'student_id', 'cohort': 'cohort_term', 'term': 'current_term'}"
+    },
+    {
+      "name": "preflight_pass",
+      "passed": true,
+      "details": "{'base_dir': '/Users/harshitsuri/digital-twin-sim/pivot/qa/fixtures/phase5_aliases', 'files_present': {'students': True, 'transcripts': True, 'enrollments': True, 'sections': True}, 'applied_aliases': {'students': {'id': 'student_id', 'cohort': 'cohort_term', 'term': 'current_term'}, 'transcripts': {'student_identifier': 'student_id', 'term': 'term_code', 'course': 'course_code', 'final_grade': 'grade', 'credit_hours': 'credits'}, 'enrollments': {}, 'sections': {'term': 'term_code', 'section': 'section_id', 'course': 'course_code', 'days': 'meeting_pattern', 'time': 'start_time'}}, 'row_counts': {'students': 3, 'transcripts': 18, 'enrollments': 8, 'sections': 18}, 'missing_value_counts': {'students': {'declared_friends': 1, 'holds': 2}, 'transcripts': {}, 'enrollments': {}, 'sections': {}}, 'passed': True, 'errors': []}"
+    },
+    {
+      "name": "missing_file_detection",
+      "passed": true,
+      "details": "[\"missing required files: ['sections.csv']\"]"
+    }
+  ]
+}

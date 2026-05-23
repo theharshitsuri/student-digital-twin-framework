@@ -1,0 +1,41 @@
+{
+  "phase": "phase1_5",
+  "passed": true,
+  "results": [
+    {
+      "name": "valid_snapshot",
+      "passed": true,
+      "details": "loaded 3 students; previous_term=2025SU; next_term=2026SP"
+    },
+    {
+      "name": "term_utils",
+      "passed": true,
+      "details": "term comparison and calendar helpers returned expected values"
+    },
+    {
+      "name": "invalid_term",
+      "passed": true,
+      "details": "students: row 2 has invalid current_term '2025XX' (Unknown term suffix: 2025XX)"
+    },
+    {
+      "name": "unknown_student",
+      "passed": true,
+      "details": "transcripts: unknown student_id values ['S9999']"
+    },
+    {
+      "name": "missing_section",
+      "passed": true,
+      "details": "transcripts: references unknown section assignments [('2025FA', '2025FA-CDA3103-99')]"
+    },
+    {
+      "name": "duplicate_transcript",
+      "passed": true,
+      "details": "transcripts: duplicate rows found for key ['student_id', 'term_code', 'course_code', 'attempt_number']"
+    },
+    {
+      "name": "impossible_credits",
+      "passed": true,
+      "details": "enrollments: credits_earned cannot exceed credits_attempted"
+    }
+  ]
+}

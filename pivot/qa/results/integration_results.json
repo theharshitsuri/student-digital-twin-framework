@@ -1,0 +1,16 @@
+{
+  "phase": "integration",
+  "passed": true,
+  "results": [
+    {
+      "name": "snapshot_term_ordering",
+      "passed": true,
+      "details": "['2024FA', '2024FA', '2024FA', '2025SP', '2025SP', '2025SP', '2025FA', '2025FA']"
+    },
+    {
+      "name": "end_to_end_recommendation_flow",
+      "passed": true,
+      "details": "[{'course_code': 'COP 4600', 'section_id': 'SEC-NEW-OS', 'score': 0.8, 'rationale': ['configured manifest-backed course policy', 'late start bonus'], 'metadata': {'policy': 'weighted_manifest_policy'}}]"
+    }
+  ]
+}

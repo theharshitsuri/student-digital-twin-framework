@@ -1,0 +1,31 @@
+{
+  "phase": "phase6",
+  "passed": true,
+  "results": [
+    {
+      "name": "manifest_load",
+      "passed": true,
+      "details": "{'grade_predictor': {'implementation': 'fixed_distribution', 'parameters': {'distribution': {'A': 0.1, 'B': 0.2, 'C': 0.4, 'D': 0.2, 'F': 0.1}, 'rationale_label': 'phase6 QA configured grade predictor'}}, 'retention_predictor': {'implementation': 'threshold_retention', 'parameters': {'low_gpa_risk': 0.6, 'default_risk': 0.1, 'cutoff_gpa': 2.8}}, 'course_choice_policy': {'implementation': 'weighted_policy', 'parameters': {'late_start_bonus': 0.3, 'friend_bonus': 0.25, 'early_penalty': 0.2}}, 'metadata': {'name': 'Phase 6 QA manifest'}}"
+    },
+    {
+      "name": "engine_instantiation",
+      "passed": true,
+      "details": "{'course_code': 'COP 4600', 'grade_distribution': {'A': 0.1, 'B': 0.2, 'C': 0.4, 'D': 0.2, 'F': 0.1}, 'expected_grade_points': 2.0, 'rationale': ['phase6 QA configured grade predictor']}"
+    },
+    {
+      "name": "configured_retention",
+      "passed": true,
+      "details": "S1002=0.6, S1001=0.1"
+    },
+    {
+      "name": "configured_course_policy",
+      "passed": true,
+      "details": "[{'course_code': 'COP 4600', 'section_id': 'SEC-11', 'score': 1.05, 'rationale': ['configured manifest-backed course policy', 'late start bonus', 'friend presence bonus'], 'metadata': {'policy': 'weighted_manifest_policy'}}, {'course_code': 'COP 4600', 'section_id': 'SEC-08', 'score': 0.3, 'rationale': ['configured manifest-backed course policy', 'early start penalty'], 'metadata': {'policy': 'weighted_manifest_policy'}}]"
+    },
+    {
+      "name": "invalid_manifest_validation",
+      "passed": true,
+      "details": "grade_predictor: negative weights are not allowed for grades ['B']"
+    }
+  ]
+}
